@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leaderboard | NEXUS GAMING</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .leaderboard {
+            max-width: 850px;
+            margin: 60px auto;
+            padding: 30px 20px;
+            background: #17172b;
+            border: 1px solid #8c35ff;
+            border-radius: 16px;
+            box-shadow: 0 0 30px #8c35ff44;
+        }
+
+        .leaderboard h1 {
+            text-align: center;
+            color: #c78cff;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #aaa;
+            margin-bottom: 30px;
+        }
+
+        .player {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            padding: 20px;
+            margin: 12px 0;
+            background: #25203b;
+            border: 1px solid #54218b;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .player:hover {
+            transform: translateX(5px);
+            box-shadow: 0 0 15px #8c35ff;
+        }
+
+        .rank {
+            color: #c78cff;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .player-name {
+            flex: 1;
+            font-weight: bold;
+        }
+
+        .points {
+            color: #c78cff;
+            font-weight: bold;
+        }
+
+        .note {
+            color: #aaa;
+            text-align: center;
+            font-size: 13px;
+            margin-top: 25px;
+        }
+
+        @media(max-width: 450px) {
+            .player {
+                padding: 14px 10px;
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>👑 NEXUS GAMING</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="profile.html">Profile</a>
+        <a href="login.html">Login</a>
+    </nav>
+</header>
+
+<main class="leaderboard">
+
+    <h1>🏆 TOP PLAYERS</h1>
+    <p class="subtitle">NEXUS GAMING GLOBAL RANKINGS</p>
+
+    <div class="player">
+        <span class="rank">🥇 01</span>
+        <span class="player-name">Legendking883</span>
+        <span class="points">5000 XP</span>
+    </div>
+
+    <div class="player">
+        <span class="rank">🥈 02</span>
+        <span class="player-name">ShadowGamer</span>
+        <span class="points">4200 XP</span>
+    </div>
+
+    <div class="player">
+        <span class="rank">🥉 03</span>
+        <span class="player-name">DarkKnight</span>
+        <span class="points">3900 XP</span>
+    </div>
+
+    <div class="player">
+        <span class="rank">04</span>
+        <span class="player-name">CyberWolf</span>
+        <span class="points">3500 XP</span>
+    </div>
+
+    <div class="player">
+        <span class="rank">05</span>
+        <span class="player-name">FireStorm</span>
+        <span class="points">3000 XP</span>
+    </div>
+
+    <p class="note">
+        DEMO RANKINGS — Sample players and points, not live scores.
+    </p>
+
+</main>
+
+<footer>
+    © 2026 NEXUS GAMING | LEGENDKING883
+</footer>
+
+</body>
+</html>
