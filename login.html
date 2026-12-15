@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | NEXUS GAMING</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .auth-container {
+            max-width: 430px;
+            margin: 65px auto;
+            padding: 35px;
+            background: #17172b;
+            border: 1px solid #8c35ff;
+            border-radius: 16px;
+            box-shadow: 0 0 30px #8c35ff55;
+        }
+
+        .auth-container h1 {
+            text-align: center;
+            color: #c78cff;
+            margin-bottom: 12px;
+        }
+
+        .auth-container p {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #bbb;
+        }
+
+        .auth-container label {
+            display: block;
+            margin: 15px 0 8px;
+        }
+
+        .auth-container input {
+            width: 100%;
+            padding: 13px;
+            background: #080812;
+            border: 1px solid #7540a8;
+            border-radius: 6px;
+            color: white;
+            outline: none;
+        }
+
+        .auth-container input:focus {
+            border-color: #bd72ff;
+            box-shadow: 0 0 10px #8c35ff;
+        }
+
+        .auth-container button {
+            width: 100%;
+            margin-top: 25px;
+            padding: 14px;
+            background: #8c35ff;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .auth-container button:hover {
+            background: #b45cff;
+        }
+
+        .auth-links {
+            text-align: center;
+            margin-top: 22px;
+        }
+
+        .auth-links a {
+            color: #c78cff;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h2>👑 NEXUS GAMING</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="profile.html">Profile</a>
+    </nav>
+</header>
+
+<main class="auth-container">
+    <h1>WELCOME BACK</h1>
+    <p>Enter the NEXUS gaming universe.</p>
+
+    <form id="loginForm">
+        <label for="username">Username</label>
+        <input id="username" type="text"
+               placeholder="Enter your username" required>
+
+        <label for="password">Password</label>
+        <input id="password" type="password"
+               placeholder="Enter your password" required>
+
+        <button type="submit">LOGIN</button>
+    </form>
+
+    <div class="auth-links">
+        <p>New player? <a href="register.html">Create an account</a></p>
+        <a href="index.html">← Back to homepage</a>
+    </div>
+</main>
+
+<footer>
+    © 2026 NEXUS GAMING | LEGENDKING883
+</footer>
+
+</body>
+</html>
