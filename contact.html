@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | NEXUS GAMING</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .contact-hero {
+            padding: 80px 20px;
+            text-align: center;
+            background: radial-gradient(circle, #35105e, #080812 75%);
+        }
+
+        .contact-hero h1 {
+            color: #c78cff;
+            font-size: clamp(38px, 6vw, 60px);
+        }
+
+        .contact-container {
+            max-width: 650px;
+            margin: auto;
+            background: #17172b;
+            padding: 30px;
+            border: 1px solid #8c35ff;
+            border-radius: 14px;
+        }
+
+        .contact-container input,
+        .contact-container select,
+        .contact-container textarea {
+            display: block;
+            width: 100%;
+            padding: 14px;
+            margin: 14px 0;
+            background: #080812;
+            color: white;
+            border: 1px solid #8c35ff;
+            border-radius: 7px;
+        }
+
+        .contact-container textarea {
+            min-height: 140px;
+            resize: vertical;
+        }
+
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .contact-card {
+            padding: 25px;
+            background: #17172b;
+            border: 1px solid #54218b;
+            border-radius: 12px;
+        }
+
+        .contact-card h3 {
+            color: #c78cff;
+            margin-bottom: 10px;
+        }
+
+        .contact-note {
+            color: #aaa;
+            font-size: 13px;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>NEXUS GAMING</h2>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="games.html">Games</a>
+        <a href="profile.html">Profile</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="achievements.html">Achievements</a>
+        <a href="leaderboard.html">Leaderboard</a>
+        <a href="community.html">Community</a>
+        <a href="tournaments.html">Tournaments</a>
+        <a href="news.html">News</a>
+        <a href="support.html">Support</a>
+        <a href="contact.html">Contact</a>
+        <a href="settings.html">Settings</a>
+    </nav>
+</header>
+
+<section class="contact-hero">
+    <h1>CONTACT NEXUS</h1>
+    <p>HAVE A QUESTION? LET'S CONNECT.</p>
+</section>
+
+<section>
+    <h2>GET IN TOUCH</h2>
+
+    <div class="contact-info">
+
+        <div class="contact-card">
+            <h3>🎮 GAMING ENQUIRIES</h3>
+            <p>Questions about games and gaming features.</p>
+        </div>
+
+        <div class="contact-card">
+            <h3>🏆 TOURNAMENTS</h3>
+            <p>Enquiries about gaming competitions.</p>
+        </div>
+
+        <div class="contact-card">
+            <h3>🛠️ TECHNICAL HELP</h3>
+            <p>Help with website problems.</p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>SEND US A MESSAGE</h2>
+
+    <div class="contact-container">
+
+        <form id="contactForm">
+
+            <input
+                type="text"
+                id="contactName"
+                placeholder="Your name"
+                required
+            >
+
+            <input
+                type="email"
+                id="contactEmail"
+                placeholder="Your email address"
+                required
+            >
+
+            <select id="contactSubject" required>
+                <option value="">Select enquiry type</option>
+                <option>Gaming Enquiry</option>
+                <option>Tournament Enquiry</option>
+                <option>Technical Support</option>
+                <option>General Question</option>
+            </select>
+
+            <textarea
+                id="contactMessage"
+                placeholder="Write your message here..."
+                required
+            ></textarea>
+
+            <button class="btn" type="submit">
+                PREPARE MESSAGE
+            </button>
+
+        </form>
+
+        <p class="contact-note">
+            This form opens your email application with a prepared message.
+            It does not automatically send or store messages.
+            Never include passwords or sensitive information.
+        </p>
+
+    </div>
+</section>
+
+<section>
+    <h2>FOLLOW NEXUS GAMING</h2>
+    <p>Our social media links will be added when the official accounts are ready.</p>
+</section>
+
+<footer>
+    <h3>NEXUS GAMING</h3>
+    <p>PLAY. COMPETE. DOMINATE.</p>
+    <p>© <span class="current-year">2026</span> NEXUS GAMING | LEGENDKING883</p>
+</footer>
+
+<script src="script.js"></script>
+
+<script>
+    document.getElementById("contactForm").addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const name = document.getElementById("contactName").value;
+        const email = document.getElementById("contactEmail").value;
+        const subject = document.getElementById("contactSubject").value;
+        const message = document.getElementById("contactMessage").value;
+
+        const emailSubject = encodeURIComponent("NEXUS GAMING - " + subject);
+
+        const emailBody = encodeURIComponent(
+            "Name: " + name +
+            "\nEmail: " + email +
+            "\n\nMessage:\n" + message
+        );
+
+        window.location.href =
+            "mailto:?subject=" + emailSubject + "&body=" + emailBody;
+    });
+</script>
+
+</body>
+</html>
