@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support | NEXUS GAMING</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .support-hero {
+            padding: 85px 20px;
+            text-align: center;
+            background: radial-gradient(circle, #35105e, #080812 75%);
+        }
+
+        .support-hero h1 {
+            font-size: clamp(38px, 6vw, 65px);
+            color: #c78cff;
+        }
+
+        .support-container {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .faq {
+            background: #17172b;
+            border: 1px solid #8c35ff;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 15px 0;
+            text-align: left;
+        }
+
+        .faq h3 {
+            color: #c78cff;
+            margin-bottom: 8px;
+        }
+
+        .support-box {
+            background: #211337;
+            border: 1px solid #8c35ff;
+            border-radius: 12px;
+            padding: 30px;
+            max-width: 650px;
+            margin: auto;
+        }
+
+        .support-box input,
+        .support-box textarea,
+        .support-box select {
+            display: block;
+            width: 100%;
+            padding: 13px;
+            margin: 12px 0;
+            background: #080812;
+            color: white;
+            border: 1px solid #8c35ff;
+            border-radius: 6px;
+        }
+
+        .support-box textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .support-note {
+            color: #aaaaaa;
+            font-size: 13px;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>NEXUS GAMING</h2>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="games.html">Games</a>
+        <a href="profile.html">Profile</a>
+        <a href="leaderboard.html">Leaderboard</a>
+        <a href="community.html">Community</a>
+        <a href="tournaments.html">Tournaments</a>
+        <a href="news.html">News</a>
+        <a href="support.html">Support</a>
+    </nav>
+</header>
+
+<section class="support-hero">
+    <h1>HELP CENTER</h1>
+    <p>NEED HELP? WE'RE HERE.</p>
+    <p>Welcome to NEXUS GAMING Support.</p>
+</section>
+
+<section>
+    <div class="support-container">
+
+        <h2>FREQUENTLY ASKED QUESTIONS</h2>
+
+        <div class="faq">
+            <h3>1. What is NEXUS GAMING?</h3>
+            <p>NEXUS GAMING is a gaming website featuring games, player profiles, community information and tournament announcements.</p>
+        </div>
+
+        <div class="faq">
+            <h3>2. How do I create an account?</h3>
+            <p>Visit the Register page to see the account registration interface. Real account creation is not connected yet.</p>
+        </div>
+
+        <div class="faq">
+            <h3>3. How do I join tournaments?</h3>
+            <p>Visit the Tournaments page and watch for official registration announcements.</p>
+        </div>
+
+        <div class="faq">
+            <h3>4. How can I find games?</h3>
+            <p>Visit the Games page to explore the gaming library and use its search feature.</p>
+        </div>
+
+        <div class="faq">
+            <h3>5. Is the leaderboard live?</h3>
+            <p>No. The current leaderboard displays demonstration data. Live rankings require a connected backend.</p>
+        </div>
+
+        <div class="faq">
+            <h3>6. What if a page does not open?</h3>
+            <p>Check your internet connection and make sure the page address is correct.</p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>CONTACT SUPPORT</h2>
+
+    <div class="support-box">
+
+        <form id="supportForm">
+
+            <input
+                type="text"
+                id="supportName"
+                placeholder="Your name"
+                required
+            >
+
+            <input
+                type="email"
+                id="supportEmail"
+                placeholder="Your email"
+                required
+            >
+
+            <select id="supportCategory" required>
+                <option value="">Choose a topic</option>
+                <option>Account Help</option>
+                <option>Gaming Help</option>
+                <option>Website Problem</option>
+                <option>Other</option>
+            </select>
+
+            <textarea
+                id="supportMessage"
+                placeholder="Describe your problem..."
+                required
+            ></textarea>
+
+            <button class="btn" type="submit">
+                Prepare Support Message
+            </button>
+
+        </form>
+
+        <p class="support-note">
+            This demonstration form does not send messages to a server.
+            It will prepare an email draft using your email application.
+            Do not enter passwords or sensitive information.
+        </p>
+
+    </div>
+</section>
+
+<footer>
+    <p>© <span class="current-year">2026</span> NEXUS GAMING | LEGENDKING883</p>
+    <p>PLAY. COMPETE. DOMINATE.</p>
+</footer>
+
+<script src="script.js"></script>
+
+<script>
+    document.getElementById("supportForm").addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const name = document.getElementById("supportName").value;
+        const email = document.getElementById("supportEmail").value;
+        const category = document.getElementById("supportCategory").value;
+        const message = document.getElementById("supportMessage").value;
+
+        const subject = encodeURIComponent("NEXUS GAMING Support - " + category);
+
+        const body = encodeURIComponent(
+            "Name: " + name +
+            "\nEmail: " + email +
+            "\nCategory: " + category +
+            "\n\nMessage:\n" + message
+        );
+
+        window.location.href = "mailto:?subject=" + subject + "&body=" + body;
+    });
+</script>
+
+</body>
+</html>
