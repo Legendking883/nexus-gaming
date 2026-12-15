@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Player Profile | NEXUS GAMING</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .profile {
+            max-width: 750px;
+            margin: 60px auto;
+            padding: 40px 20px;
+            text-align: center;
+            background: #17172b;
+            border: 1px solid #a64dff;
+            border-radius: 18px;
+            box-shadow: 0 0 30px #8c35ff55;
+        }
+        .crown { font-size: 65px; }
+        .username {
+            color: #c78cff;
+            font-size: 35px;
+            margin: 15px;
+        }
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-top: 35px;
+        }
+        .stat {
+            background: #25203b;
+            padding: 20px 8px;
+            border-radius: 10px;
+        }
+        .stat h3 { color: #c78cff; }
+        @media(max-width: 500px) {
+            .stats { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h2>👑 NEXUS GAMING</h2>
+    <nav><a href="index.html">Home</a></nav>
+</header>
+
+<main class="profile">
+    <div class="crown">👑</div>
+    <h1 class="username">LEGENDKING883</h1>
+    <p>THE FUTURE GAMING CHAMPION</p>
+
+    <div class="stats">
+        <div class="stat">
+            <h3>01</h3>
+            <p>Player Level</p>
+        </div>
+        <div class="stat">
+            <h3>ROOKIE</h3>
+            <p>Player Rank</p>
+        </div>
+        <div class="stat">
+            <h3>NEXUS</h3>
+            <p>Team</p>
+        </div>
+    </div>
+</main>
+
+<footer>
+    © 2026 NEXUS GAMING
+</footer>
+
+</body>
+</html>
