@@ -1,0 +1,153 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080812;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #101020;
+    border-bottom: 1px solid #8b35ff;
+}
+
+header h2 {
+    color: #b36bff;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #bd72ff;
+}
+
+.hero {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    background: radial-gradient(circle, #29104d, #080812 70%);
+}
+
+.tag {
+    color: #c78cff;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 6vw, 65px);
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #b45cff;
+    text-shadow: 0 0 20px #9b35ff;
+}
+
+.hero h2 {
+    letter-spacing: 8px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.btn {
+    padding: 15px 30px;
+    background: #8c35ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    box-shadow: 0 0 20px #8c35ff;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #b45cff;
+    transform: scale(1.05);
+}
+
+section:not(.hero) {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+section h2 {
+    color: #bd72ff;
+    margin-bottom: 35px;
+}
+
+.games {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.game {
+    background: #17172b;
+    padding: 35px 20px;
+    border: 1px solid #54218b;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.game:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px #8c35ff;
+}
+
+.game h3 {
+    color: #d2a5ff;
+    margin-bottom: 15px;
+}
+
+#about p, #contact p {
+    line-height: 1.8;
+    max-width: 650px;
+    margin: auto;
+}
+
+footer {
+    background: #101020;
+    text-align: center;
+    padding: 25px;
+    color: #aaa;
+    border-top: 1px solid #54218b;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+
+    .hero h2 {
+        letter-spacing: 4px;
+    }
+}
