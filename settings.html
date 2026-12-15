@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings | NEXUS GAMING</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .settings {
+            max-width: 800px;
+            margin: 55px auto;
+            padding: 25px;
+        }
+
+        .settings h1 {
+            text-align: center;
+            color: #c78cff;
+            margin-bottom: 35px;
+        }
+
+        .setting-card {
+            background: #17172b;
+            border: 1px solid #7540a8;
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 22px;
+        }
+
+        .setting-card h2 {
+            color: #c78cff;
+            margin-bottom: 20px;
+        }
+
+        .setting-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            padding: 15px 0;
+            border-bottom: 1px solid #39304d;
+        }
+
+        .setting-row:last-child {
+            border-bottom: none;
+        }
+
+        .setting-row label {
+            color: white;
+        }
+
+        .setting-row input[type="checkbox"] {
+            width: 20px;
+            height: 20px;
+            accent-color: #a64dff;
+            cursor: pointer;
+        }
+
+        .setting-row select {
+            background: #080812;
+            color: white;
+            border: 1px solid #7540a8;
+            padding: 9px;
+            border-radius: 6px;
+        }
+
+        .setting-button {
+            background: #8c35ff;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .setting-button:hover {
+            background: #b45cff;
+        }
+
+        .notice {
+            color: #aaa;
+            font-size: 13px;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>👑 NEXUS GAMING</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="profile.html">Profile</a>
+        <a href="games.html">Games</a>
+    </nav>
+</header>
+
+<main class="settings">
+
+    <h1>⚙️ PLAYER SETTINGS</h1>
+
+    <section class="setting-card">
+        <h2>👤 Account</h2>
+
+        <div class="setting-row">
+            <label>Gaming Username</label>
+            <strong>Legendking883</strong>
+        </div>
+
+        <div class="setting-row">
+            <label>Account Type</label>
+            <strong>Player</strong>
+        </div>
+    </section>
+
+    <section class="setting-card">
+        <h2>🎨 Appearance</h2>
+
+        <div class="setting-row">
+            <label for="glow">Neon Glow Effects</label>
+            <input type="checkbox" id="glow" checked>
+        </div>
+
+        <div class="setting-row">
+            <label for="animations">Animations</label>
+            <input type="checkbox" id="animations" checked>
+        </div>
+
+        <div class="setting-row">
+            <label for="theme">Theme</label>
+            <select id="theme">
+                <option value="purple">Neon Purple</option>
+                <option value="blue">Cyber Blue</option>
+                <option value="red">Fire Red</option>
+            </select>
+        </div>
+    </section>
+
+    <section class="setting-card">
+        <h2>🔊 Preferences</h2>
+
+        <div class="setting-row">
+            <label for="sound">Sound Effects</label>
+            <input type="checkbox" id="sound">
+        </div>
+
+        <div class="setting-row">
+            <label for="notifications">Notifications</label>
+            <input type="checkbox" id="notifications" checked>
+        </div>
+    </section>
+
+    <section class="setting-card">
+        <h2>💾 Save Preferences</h2>
+
+        <button class="setting-button" id="saveSettings">
+            SAVE SETTINGS
+        </button>
+
+        <p class="notice" id="status">
+            Preferences are currently stored only in this browser.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    © 2026 NEXUS GAMING | LEGENDKING883
+</footer>
+
+<script>
+    const controls = [
+        "glow",
+        "animations",
+        "theme",
+        "sound",
+        "notifications"
+    ];
+
+    controls.forEach(function(id) {
+        const saved = localStorage.getItem("nexus_" + id);
+        const control = document.getElementById(id);
+
+        if (saved !== null) {
+            if (control.type === "checkbox") {
+                control.checked = saved === "true";
+            } else {
+                control.value = saved;
+            }
+        }
+    });
+
+    document.getElementById("saveSettings").addEventListener("click", function() {
+        controls.forEach(function(id) {
+            const control = document.getElementById(id);
+            const value = control.type === "checkbox"
+                ? control.checked
+                : control.value;
+
+            localStorage.setItem("nexus_" + id, value);
+        });
+
+        document.getElementById("status").textContent =
+            "Your preferences have been saved in this browser!";
+    });
+</script>
+
+</body>
+</html>
