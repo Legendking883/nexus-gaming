@@ -1,126 +1,284 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>NEXUS GAMING | Legendking883</title>
 
+    <meta name="description" content="Welcome to NEXUS GAMING. Explore games, tournaments, leaderboards and the gaming community.">
+
     <link rel="stylesheet" href="style.css">
+
+    <style>
+        .hero {
+            min-height: 85vh;
+        }
+
+        .hero h1 {
+            text-transform: uppercase;
+        }
+
+        .hero .username {
+            color: #c78cff;
+            font-size: 25px;
+            letter-spacing: 5px;
+            margin: 15px 0;
+            text-shadow: 0 0 15px #8c35ff;
+        }
+
+        .section-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+        }
+
+        .section-card {
+            background: #17172b;
+            padding: 28px 20px;
+            border: 1px solid #54218b;
+            border-radius: 12px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .section-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 0 25px #8c35ff88;
+        }
+
+        .section-card h3 {
+            color: #c78cff;
+            margin-bottom: 10px;
+        }
+
+        .section-card p {
+            color: #cccccc;
+            margin-bottom: 18px;
+        }
+
+        .section-card a {
+            color: #c78cff;
+            text-decoration: none;
+        }
+
+        .section-card a:hover {
+            text-decoration: underline;
+        }
+
+        .main-nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 13px;
+        }
+
+        .main-nav a {
+            font-size: 14px;
+        }
+
+        .welcome-text {
+            max-width: 700px;
+            margin: 15px auto;
+        }
+    </style>
 </head>
 
 <body>
 
-    <!-- NAVIGATION -->
-    <header>
-        <h2>👑 NEXUS GAMING</h2>
+    <!-- HEADER -->
 
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#games">Games</a>
+    <header>
+        <h2>NEXUS GAMING</h2>
+
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="games.html">Games</a>
             <a href="profile.html">Profile</a>
-            <a href="#about">About</a>
-            <a href="#contact">Contact</a>
+            <a href="leaderboard.html">Leaderboard</a>
+            <a href="community.html">Community</a>
+            <a href="tournaments.html">Tournaments</a>
+            <a href="news.html">News</a>
+            <a href="support.html">Support</a>
+            <a href="settings.html">Settings</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
         </nav>
     </header>
 
+
     <!-- HERO SECTION -->
-    <section id="home" class="hero">
+
+    <section class="hero">
 
         <p class="tag">WELCOME TO THE NEXT LEVEL</p>
 
         <h1>
-            PLAY. COMPETE.
+            PLAY. COMPETE.<br>
             <span>DOMINATE.</span>
         </h1>
 
-        <h2>LEGENDKING883</h2>
+        <p class="username">LEGENDKING883</p>
 
-        <p>Your ultimate destination for gaming.</p>
+        <p class="welcome-text">
+            Enter the world of NEXUS GAMING.
+            Explore your favourite games, discover competitions,
+            follow gaming updates and become a legend.
+        </p>
 
         <div class="hero-buttons">
-            <a href="#games" class="btn">EXPLORE GAMES</a>
-
-            <a href="profile.html" class="btn">
-                MY PROFILE 👑
-            </a>
+            <a href="games.html" class="btn">EXPLORE GAMES</a>
+            <a href="profile.html" class="btn">MY PROFILE</a>
         </div>
 
     </section>
 
-    <!-- GAMES SECTION -->
-    <section id="games">
 
-        <h2>EXPLORE GAMES</h2>
+    <!-- GAMING CATEGORIES -->
 
-        <div class="games">
+    <section>
 
-            <div class="game">
-                <h3>⚔️ Competitive Gaming</h3>
-                <p>Challenge yourself and become a champion.</p>
+        <h2>EXPLORE THE GAMING WORLD</h2>
+
+        <div class="section-grid">
+
+            <div class="section-card">
+                <h3>🎮 GAME LIBRARY</h3>
+                <p>Discover exciting games and explore your gaming interests.</p>
+                <a href="games.html">Explore Games →</a>
             </div>
 
-            <div class="game">
-                <h3>🌌 Adventure Games</h3>
-                <p>Explore new worlds and discover adventures.</p>
+            <div class="section-card">
+                <h3>🏆 TOURNAMENTS</h3>
+                <p>Discover competitions and upcoming gaming challenges.</p>
+                <a href="tournaments.html">Enter Arena →</a>
             </div>
 
-            <div class="game">
-                <h3>🎮 PC Gaming</h3>
-                <p>Experience gaming at another level.</p>
+            <div class="section-card">
+                <h3>👑 LEADERBOARD</h3>
+                <p>Explore player rankings and gaming achievements.</p>
+                <a href="leaderboard.html">View Rankings →</a>
             </div>
 
-            <div class="game">
-                <h3>🏆 Multiplayer Games</h3>
-                <p>Play with friends and compete together.</p>
+            <div class="section-card">
+                <h3>🌐 COMMUNITY</h3>
+                <p>Explore the NEXUS gaming community.</p>
+                <a href="community.html">Visit Community →</a>
             </div>
 
-            <div class="game">
-                <h3>🔥 Action Games</h3>
-                <p>Enter the battlefield and prove your skills.</p>
+            <div class="section-card">
+                <h3>📰 GAMING NEWS</h3>
+                <p>Read announcements and gaming updates.</p>
+                <a href="news.html">Read News →</a>
             </div>
 
-            <div class="game">
-                <h3>🚀 Upcoming Games</h3>
-                <p>Discover the next big gaming experiences.</p>
+            <div class="section-card">
+                <h3>🛠️ SUPPORT</h3>
+                <p>Find answers and get help with the website.</p>
+                <a href="support.html">Get Support →</a>
             </div>
 
         </div>
 
     </section>
 
-    <!-- ABOUT SECTION -->
+
+    <!-- ABOUT -->
+
     <section id="about">
 
-        <h2>ABOUT NEXUS</h2>
+        <h2>ABOUT NEXUS GAMING</h2>
 
         <p>
-            NEXUS GAMING is built for gamers who love competition,
-            adventure and unforgettable gaming experiences.
+            NEXUS GAMING is a gaming platform created for gamers
+            who love exploring games, competing in challenges
+            and enjoying the gaming world.
+        </p>
 
-            Join the next generation of gaming.
+        <p>
+            Our goal is to build a gaming destination with
+            player profiles, competitions, achievements,
+            community features and much more.
         </p>
 
     </section>
 
-    <!-- CONTACT SECTION -->
-    <section id="contact">
 
-        <h2>CONTACT</h2>
+    <!-- PLAYER SECTION -->
 
-        <p>Welcome to the NEXUS GAMING community.</p>
+    <section>
 
-        <a href="profile.html" class="btn">VISIT PLAYER PROFILE</a>
+        <h2>YOUR GAMING JOURNEY</h2>
+
+        <div class="section-grid">
+
+            <div class="section-card">
+                <h3>👤 PLAYER PROFILE</h3>
+                <p>Visit the Legendking883 player profile.</p>
+                <a href="profile.html">View Profile →</a>
+            </div>
+
+            <div class="section-card">
+                <h3>⚙️ SETTINGS</h3>
+                <p>Explore your website preferences.</p>
+                <a href="settings.html">Open Settings →</a>
+            </div>
+
+            <div class="section-card">
+                <h3>🔐 PLAYER ACCOUNT</h3>
+                <p>Explore the login and registration interfaces.</p>
+                <a href="login.html">Login →</a>
+                <span> | </span>
+                <a href="register.html">Register →</a>
+            </div>
+
+        </div>
 
     </section>
 
+
+    <!-- CONTACT -->
+
+    <section id="contact">
+
+        <h2>CONTACT & SUPPORT</h2>
+
+        <p>
+            Need help with NEXUS GAMING?
+            Visit our support centre for frequently asked questions
+            and contact information.
+        </p>
+
+        <br>
+
+        <a href="support.html" class="btn">VISIT HELP CENTER</a>
+
+    </section>
+
+
     <!-- FOOTER -->
+
     <footer>
-        <p>© 2026 NEXUS GAMING</p>
-        <p>POWERED BY LEGENDKING883 👑</p>
-        <p>PLAY • COMPETE • DOMINATE</p>
+
+        <h3>NEXUS GAMING</h3>
+
+        <p>PLAY. COMPETE. DOMINATE.</p>
+
+        <p>
+            © <span class="current-year">2026</span>
+            NEXUS GAMING | LEGENDKING883
+        </p>
+
+        <p>
+            <a href="index.html">Home</a> |
+            <a href="games.html">Games</a> |
+            <a href="support.html">Support</a>
+        </p>
+
     </footer>
+
 
     <script src="script.js"></script>
 
