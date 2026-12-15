@@ -1,4 +1,19 @@
 
+/* =================================
+   NEXUS GAMING - GLOBAL DESIGN
+   LEGENDKING883
+================================= */
+
+:root {
+    --background: #080812;
+    --surface: #17172b;
+    --surface-light: #25203b;
+    --purple: #8c35ff;
+    --purple-light: #c78cff;
+    --white: #ffffff;
+    --muted: #aaaaaa;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -7,61 +22,81 @@
 }
 
 body {
-    background: #080812;
-    color: white;
+    background: var(--background);
+    color: var(--white);
     font-family: Arial, sans-serif;
+    line-height: 1.6;
 }
+
+/* NAVIGATION */
 
 header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 25px 8%;
-    background: #101020;
-    border-bottom: 1px solid #8b35ff;
+    padding: 22px 7%;
+    background: rgba(16, 16, 32, 0.96);
+    border-bottom: 1px solid var(--purple);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    flex-wrap: wrap;
+    gap: 15px;
 }
 
 header h2 {
-    color: #b36bff;
+    color: var(--purple-light);
     letter-spacing: 2px;
+    text-shadow: 0 0 12px var(--purple);
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
 }
 
 nav a {
-    color: white;
+    color: var(--white);
     text-decoration: none;
-    margin-left: 25px;
     transition: 0.3s;
 }
 
 nav a:hover {
-    color: #bd72ff;
+    color: var(--purple-light);
+    text-shadow: 0 0 12px var(--purple);
 }
 
+/* HOMEPAGE HERO */
+
 .hero {
-    min-height: 75vh;
+    min-height: 78vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     text-align: center;
-    padding: 40px 20px;
-    background: radial-gradient(circle, #29104d, #080812 70%);
+    padding: 50px 20px;
+    background:
+        radial-gradient(ellipse at center, #35105e 0%, #150b28 40%, #080812 80%);
+    animation: fadeIn 1.2s ease;
 }
 
 .tag {
-    color: #c78cff;
+    color: var(--purple-light);
     letter-spacing: 5px;
     margin-bottom: 25px;
 }
 
 .hero h1 {
-    font-size: clamp(35px, 6vw, 65px);
+    font-size: clamp(35px, 6vw, 70px);
+    line-height: 1.2;
     margin-bottom: 20px;
 }
 
 .hero h1 span {
-    color: #b45cff;
-    text-shadow: 0 0 20px #9b35ff;
+    color: var(--purple-light);
+    text-shadow: 0 0 25px var(--purple);
 }
 
 .hero h2 {
@@ -69,24 +104,34 @@ nav a:hover {
     margin-bottom: 20px;
 }
 
-.hero p {
-    margin-bottom: 25px;
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
 }
 
+/* BUTTONS */
+
 .btn {
-    padding: 15px 30px;
-    background: #8c35ff;
+    display: inline-block;
+    padding: 14px 28px;
+    background: var(--purple);
     color: white;
     text-decoration: none;
-    border-radius: 6px;
-    box-shadow: 0 0 20px #8c35ff;
+    border-radius: 7px;
+    box-shadow: 0 0 15px #8c35ff88;
     transition: 0.3s;
 }
 
 .btn:hover {
     background: #b45cff;
-    transform: scale(1.05);
+    transform: translateY(-4px);
+    box-shadow: 0 0 28px var(--purple);
 }
+
+/* GENERAL SECTIONS */
 
 section:not(.hero) {
     padding: 70px 8%;
@@ -94,9 +139,11 @@ section:not(.hero) {
 }
 
 section h2 {
-    color: #bd72ff;
-    margin-bottom: 35px;
+    color: var(--purple-light);
+    margin-bottom: 25px;
 }
+
+/* GAME CARDS */
 
 .games {
     display: grid;
@@ -104,50 +151,137 @@ section h2 {
     gap: 25px;
 }
 
-.game {
-    background: #17172b;
-    padding: 35px 20px;
+.game,
+.library-game,
+.community-card,
+.admin-card,
+.setting-card,
+.player,
+.admin-section {
+    background: var(--surface);
     border: 1px solid #54218b;
     border-radius: 12px;
     transition: 0.3s;
 }
 
-.game:hover {
-    transform: translateY(-10px);
-    box-shadow: 0 0 25px #8c35ff;
+.game {
+    padding: 35px 20px;
+}
+
+.game:hover,
+.library-game:hover,
+.community-card:hover,
+.admin-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 0 22px #8c35ff88;
 }
 
 .game h3 {
-    color: #d2a5ff;
+    color: var(--purple-light);
     margin-bottom: 15px;
 }
 
-#about p, #contact p {
-    line-height: 1.8;
-    max-width: 650px;
+/* ABOUT AND CONTACT */
+
+#about p,
+#contact p {
+    line-height: 1.9;
+    max-width: 700px;
     margin: auto;
 }
+
+/* FOOTER */
 
 footer {
     background: #101020;
     text-align: center;
     padding: 25px;
-    color: #aaa;
+    color: var(--muted);
     border-top: 1px solid #54218b;
+    margin-top: 30px;
 }
 
-@media (max-width: 600px) {
+/* INPUTS */
+
+input,
+select,
+button {
+    font-family: inherit;
+}
+
+input:focus,
+select:focus {
+    outline: 1px solid var(--purple-light);
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 700px) {
     header {
+        justify-content: center;
+        text-align: center;
         flex-direction: column;
-        gap: 20px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 14px;
     }
 
     nav a {
-        margin: 0 7px;
-        font-size: 13px;
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: 65vh;
     }
 
     .hero h2 {
         letter-spacing: 4px;
+    }
+
+    section:not(.hero) {
+        padding: 45px 5%;
+    }
+}
+
+@media (max-width: 400px) {
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .btn {
+        text-align: center;
+    }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
     }
 }
