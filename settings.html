@@ -6,205 +6,128 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Settings | NEXUS GAMING</title>
     <link rel="stylesheet" href="style.css">
-
-    <style>
-        .settings {
-            max-width: 800px;
-            margin: 55px auto;
-            padding: 25px;
-        }
-
-        .settings h1 {
-            text-align: center;
-            color: #c78cff;
-            margin-bottom: 35px;
-        }
-
-        .setting-card {
-            background: #17172b;
-            border: 1px solid #7540a8;
-            border-radius: 12px;
-            padding: 25px;
-            margin-bottom: 22px;
-        }
-
-        .setting-card h2 {
-            color: #c78cff;
-            margin-bottom: 20px;
-        }
-
-        .setting-row {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 15px;
-            padding: 15px 0;
-            border-bottom: 1px solid #39304d;
-        }
-
-        .setting-row:last-child {
-            border-bottom: none;
-        }
-
-        .setting-row label {
-            color: white;
-        }
-
-        .setting-row input[type="checkbox"] {
-            width: 20px;
-            height: 20px;
-            accent-color: #a64dff;
-            cursor: pointer;
-        }
-
-        .setting-row select {
-            background: #080812;
-            color: white;
-            border: 1px solid #7540a8;
-            padding: 9px;
-            border-radius: 6px;
-        }
-
-        .setting-button {
-            background: #8c35ff;
-            color: white;
-            padding: 12px 20px;
-            border: none;
-            border-radius: 6px;
-            cursor: pointer;
-        }
-
-        .setting-button:hover {
-            background: #b45cff;
-        }
-
-        .notice {
-            color: #aaa;
-            font-size: 13px;
-            margin-top: 15px;
-        }
-    </style>
 </head>
-
 <body>
 
 <header>
-    <h2>👑 NEXUS GAMING</h2>
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="profile.html">Profile</a>
-        <a href="games.html">Games</a>
-    </nav>
+    <div class="container">
+        <h1 class="logo">NEXUS <span>GAMING</span></h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="games.html">Games</a>
+            <a href="profile.html">Profile</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="achievements.html">Achievements</a>
+            <a href="leaderboard.html">Leaderboard</a>
+            <a href="community.html">Community</a>
+            <a href="tournaments.html">Tournaments</a>
+            <a href="news.html">News</a>
+            <a href="support.html">Support</a>
+            <a href="contact.html">Contact</a>
+            <a href="settings.html">Settings</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+        </nav>
+    </div>
 </header>
 
-<main class="settings">
+<main class="container">
 
-    <h1>⚙️ PLAYER SETTINGS</h1>
+    <section class="page-heading">
+        <h2>PLAYER <span>SETTINGS</span></h2>
+        <p>Customize your NEXUS experience.</p>
+    </section>
 
-    <section class="setting-card">
-        <h2>👤 Account</h2>
+    <section>
+        <h2 class="section-title">PLAYER <span>INFORMATION</span></h2>
 
-        <div class="setting-row">
-            <label>Gaming Username</label>
-            <strong>Legendking883</strong>
-        </div>
-
-        <div class="setting-row">
-            <label>Account Type</label>
-            <strong>Player</strong>
+        <div class="feature-card">
+            <p>Username: <strong>LEGENDKING883</strong></p>
+            <p>Account Type: <strong>Player</strong></p>
+            <p>Platform: <strong>NEXUS GAMING</strong></p>
+            <a href="profile.html" class="btn">VIEW PROFILE</a>
         </div>
     </section>
 
-    <section class="setting-card">
-        <h2>🎨 Appearance</h2>
+    <section>
+        <h2 class="section-title">APPEARANCE <span>SETTINGS</span></h2>
 
-        <div class="setting-row">
-            <label for="glow">Neon Glow Effects</label>
-            <input type="checkbox" id="glow" checked>
-        </div>
+        <div class="feature-card">
+            <label for="glowSetting">Neon glow effects</label>
+            <input type="checkbox" id="glowSetting" checked>
+            <br><br>
 
-        <div class="setting-row">
-            <label for="animations">Animations</label>
-            <input type="checkbox" id="animations" checked>
-        </div>
+            <label for="animationSetting">Website animations</label>
+            <input type="checkbox" id="animationSetting" checked>
+            <br><br>
 
-        <div class="setting-row">
-            <label for="theme">Theme</label>
-            <select id="theme">
-                <option value="purple">Neon Purple</option>
-                <option value="blue">Cyber Blue</option>
-                <option value="red">Fire Red</option>
-            </select>
+            <label for="themeSetting">Dark theme</label>
+            <input type="checkbox" id="themeSetting" checked>
         </div>
     </section>
 
-    <section class="setting-card">
-        <h2>🔊 Preferences</h2>
+    <section>
+        <h2 class="section-title">SOUND & <span>NOTIFICATIONS</span></h2>
 
-        <div class="setting-row">
-            <label for="sound">Sound Effects</label>
-            <input type="checkbox" id="sound">
-        </div>
+        <div class="feature-card">
+            <label for="soundSetting">Sound effects</label>
+            <input type="checkbox" id="soundSetting">
+            <br><br>
 
-        <div class="setting-row">
-            <label for="notifications">Notifications</label>
-            <input type="checkbox" id="notifications" checked>
+            <label for="notificationSetting">Notifications</label>
+            <input type="checkbox" id="notificationSetting" checked>
         </div>
     </section>
 
-    <section class="setting-card">
-        <h2>💾 Save Preferences</h2>
-
-        <button class="setting-button" id="saveSettings">
-            SAVE SETTINGS
-        </button>
-
-        <p class="notice" id="status">
-            Preferences are currently stored only in this browser.
-        </p>
+    <section class="player-section">
+        <div class="player-card">
+            <button class="btn" id="saveSettings">SAVE PREFERENCES</button>
+            <p id="settingsStatus" aria-live="polite"></p>
+        </div>
     </section>
 
 </main>
 
 <footer>
-    © 2026 NEXUS GAMING | LEGENDKING883
+    <div class="container">
+        <h2>NEXUS <span>GAMING</span></h2>
+        <p>PLAY. COMPETE. DOMINATE.</p>
+        <p>© <span id="year"></span> NEXUS GAMING. All rights reserved.</p>
+    </div>
 </footer>
 
+<script src="script.js"></script>
+
 <script>
-    const controls = [
-        "glow",
-        "animations",
-        "theme",
-        "sound",
-        "notifications"
+    const settingIds = [
+        "glowSetting",
+        "animationSetting",
+        "themeSetting",
+        "soundSetting",
+        "notificationSetting"
     ];
 
-    controls.forEach(function(id) {
-        const saved = localStorage.getItem("nexus_" + id);
-        const control = document.getElementById(id);
+    function loadSettings() {
+        settingIds.forEach(function(id) {
+            const saved = localStorage.getItem("nexus_" + id);
 
-        if (saved !== null) {
-            if (control.type === "checkbox") {
-                control.checked = saved === "true";
-            } else {
-                control.value = saved;
+            if (saved !== null) {
+                document.getElementById(id).checked = saved === "true";
             }
-        }
-    });
+        });
+    }
 
     document.getElementById("saveSettings").addEventListener("click", function() {
-        controls.forEach(function(id) {
-            const control = document.getElementById(id);
-            const value = control.type === "checkbox"
-                ? control.checked
-                : control.value;
-
+        settingIds.forEach(function(id) {
+            const value = document.getElementById(id).checked;
             localStorage.setItem("nexus_" + id, value);
         });
 
-        document.getElementById("status").textContent =
-            "Your preferences have been saved in this browser!";
+        document.getElementById("settingsStatus").textContent =
+            "Preferences saved successfully on this browser!";
     });
+
+    loadSettings();
 </script>
 
 </body>
