@@ -22,13 +22,11 @@ body {
     font-size: clamp(36px, 6vw, 60px);
     color: #c084fc;
     text-shadow: 0 0 20px #9333ea;
-    margin-bottom: 12px;
     letter-spacing: 3px;
 }
 
 .games-heading p {
     color: #aaa;
-    font-size: 16px;
 }
 
 .search-container {
@@ -67,13 +65,13 @@ body {
     border: 1px solid #48246f;
     border-radius: 16px;
     overflow: hidden;
-    transition: transform .3s, border-color .3s, box-shadow .3s;
+    transition: .3s;
 }
 
 .game-card:hover {
     transform: translateY(-8px);
     border-color: #b45cff;
-    box-shadow: 0 8px 30px #922bff44;
+    box-shadow: 0 8px 30px #922bff66;
 }
 
 .game-image {
@@ -88,7 +86,7 @@ body {
     height: 100%;
     object-fit: cover;
     display: block;
-    transition: transform .5s;
+    transition: .5s;
 }
 
 .game-card:hover .game-image img {
@@ -197,11 +195,16 @@ body {
     >
 </div>
 
-<section class="games-grid" id="gamesGrid">
+<section class="games-grid">
 
+    <!-- MINECRAFT -->
     <article class="game-card" data-name="minecraft">
         <div class="game-image">
-            <img src="images/minecraft.jpg" alt="Minecraft">
+            <img
+                src="https://techraptor.net/sites/default/files/2022-12/Minecraft%20End%20Poem%20Public%20Domain%20Main.jpg"
+                alt="Minecraft"
+                onerror="this.style.display='none'"
+            >
         </div>
         <div class="game-info">
             <span class="game-category">Sandbox / Survival</span>
@@ -212,10 +215,14 @@ body {
         </div>
     </article>
 
+    <!-- GTA V -->
     <article class="game-card" data-name="gta gta v grand theft auto">
         <div class="game-image">
-            <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/header.jpg"
-                 alt="GTA V">
+            <img
+                src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/header.jpg"
+                alt="GTA V"
+                onerror="this.style.display='none'"
+            >
         </div>
         <div class="game-info">
             <span class="game-category">Open World / Action</span>
@@ -226,9 +233,14 @@ body {
         </div>
     </article>
 
+    <!-- VALORANT -->
     <article class="game-card" data-name="valorant">
         <div class="game-image">
-            <img src="images/valorant.jpg" alt="Valorant">
+            <img
+                src="https://cdn.bynogame.com/contentEditor/undefined-1651217723522.jpeg"
+                alt="Valorant"
+                onerror="this.style.display='none'"
+            >
         </div>
         <div class="game-info">
             <span class="game-category">Tactical FPS</span>
@@ -239,9 +251,14 @@ body {
         </div>
     </article>
 
+    <!-- FORTNITE -->
     <article class="game-card" data-name="fortnite">
         <div class="game-image">
-            <img src="images/fortnite.jpg" alt="Fortnite">
+            <img
+                src="https://cdn2.unrealengine.com/fnbr-32-00-c5s5-clyde-discoverplaylist-tiles-br-1920x1080-1920x1080-0977ce162863.jpg?resize=1&w=1280"
+                alt="Fortnite"
+                onerror="this.style.display='none'"
+            >
         </div>
         <div class="game-info">
             <span class="game-category">Battle Royale</span>
@@ -252,10 +269,14 @@ body {
         </div>
     </article>
 
+    <!-- FORZA HORIZON 5 -->
     <article class="game-card" data-name="forza forza horizon 5">
         <div class="game-image">
-            <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/header.jpg"
-                 alt="Forza Horizon 5">
+            <img
+                src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/header.jpg"
+                alt="Forza Horizon 5"
+                onerror="this.style.display='none'"
+            >
         </div>
         <div class="game-info">
             <span class="game-category">Racing</span>
@@ -266,10 +287,14 @@ body {
         </div>
     </article>
 
+    <!-- COUNTER STRIKE 2 -->
     <article class="game-card" data-name="counter strike counter strike 2 cs2">
         <div class="game-image">
-            <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/header.jpg"
-                 alt="Counter Strike 2">
+            <img
+                src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/header.jpg"
+                alt="Counter Strike 2"
+                onerror="this.style.display='none'"
+            >
         </div>
         <div class="game-info">
             <span class="game-category">Competitive FPS</span>
