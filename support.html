@@ -6,187 +6,136 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Support | NEXUS GAMING</title>
     <link rel="stylesheet" href="style.css">
-
-    <style>
-        .support-hero {
-            padding: 85px 20px;
-            text-align: center;
-            background: radial-gradient(circle, #35105e, #080812 75%);
-        }
-
-        .support-hero h1 {
-            font-size: clamp(38px, 6vw, 65px);
-            color: #c78cff;
-        }
-
-        .support-container {
-            max-width: 850px;
-            margin: auto;
-        }
-
-        .faq {
-            background: #17172b;
-            border: 1px solid #8c35ff;
-            border-radius: 10px;
-            padding: 20px;
-            margin: 15px 0;
-            text-align: left;
-        }
-
-        .faq h3 {
-            color: #c78cff;
-            margin-bottom: 8px;
-        }
-
-        .support-box {
-            background: #211337;
-            border: 1px solid #8c35ff;
-            border-radius: 12px;
-            padding: 30px;
-            max-width: 650px;
-            margin: auto;
-        }
-
-        .support-box input,
-        .support-box textarea,
-        .support-box select {
-            display: block;
-            width: 100%;
-            padding: 13px;
-            margin: 12px 0;
-            background: #080812;
-            color: white;
-            border: 1px solid #8c35ff;
-            border-radius: 6px;
-        }
-
-        .support-box textarea {
-            min-height: 120px;
-            resize: vertical;
-        }
-
-        .support-note {
-            color: #aaaaaa;
-            font-size: 13px;
-            margin-top: 15px;
-        }
-    </style>
 </head>
-
 <body>
 
 <header>
-    <h2>NEXUS GAMING</h2>
-
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="games.html">Games</a>
-        <a href="profile.html">Profile</a>
-        <a href="leaderboard.html">Leaderboard</a>
-        <a href="community.html">Community</a>
-        <a href="tournaments.html">Tournaments</a>
-        <a href="news.html">News</a>
-        <a href="support.html">Support</a>
-    </nav>
+    <div class="container">
+        <h1 class="logo">NEXUS <span>GAMING</span></h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="games.html">Games</a>
+            <a href="profile.html">Profile</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="achievements.html">Achievements</a>
+            <a href="leaderboard.html">Leaderboard</a>
+            <a href="community.html">Community</a>
+            <a href="tournaments.html">Tournaments</a>
+            <a href="news.html">News</a>
+            <a href="support.html">Support</a>
+            <a href="contact.html">Contact</a>
+            <a href="settings.html">Settings</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+        </nav>
+    </div>
 </header>
 
-<section class="support-hero">
-    <h1>HELP CENTER</h1>
-    <p>NEED HELP? WE'RE HERE.</p>
-    <p>Welcome to NEXUS GAMING Support.</p>
-</section>
+<main class="container">
 
-<section>
-    <div class="support-container">
+    <section class="page-heading">
+        <h2>NEXUS <span>SUPPORT</span></h2>
+        <p>Need help? We're here to guide you.</p>
+    </section>
 
-        <h2>FREQUENTLY ASKED QUESTIONS</h2>
+    <section>
+        <h2 class="section-title">FREQUENTLY ASKED <span>QUESTIONS</span></h2>
 
-        <div class="faq">
-            <h3>1. What is NEXUS GAMING?</h3>
-            <p>NEXUS GAMING is a gaming website featuring games, player profiles, community information and tournament announcements.</p>
+        <div class="feature-grid">
+
+            <div class="feature-card">
+                <h3>🎮 What is NEXUS GAMING?</h3>
+                <p>
+                    NEXUS GAMING is a gaming website where
+                    you can explore games, view player pages
+                    and discover gaming features.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>👤 How do I create an account?</h3>
+                <p>
+                    Visit the Register page to explore
+                    our registration interface.
+                </p>
+                <a href="register.html" class="btn">REGISTER PAGE</a>
+            </div>
+
+            <div class="feature-card">
+                <h3>🏆 Are tournaments available?</h3>
+                <p>
+                    Our tournament page currently showcases
+                    planned competitions.
+                </p>
+                <a href="tournaments.html" class="btn">VIEW TOURNAMENTS</a>
+            </div>
+
+            <div class="feature-card">
+                <h3>📊 Is the leaderboard live?</h3>
+                <p>
+                    No. The current leaderboard uses
+                    sample player information.
+                </p>
+            </div>
+
         </div>
+    </section>
 
-        <div class="faq">
-            <h3>2. How do I create an account?</h3>
-            <p>Visit the Register page to see the account registration interface. Real account creation is not connected yet.</p>
+    <section>
+        <h2 class="section-title">SEND A <span>SUPPORT REQUEST</span></h2>
+
+        <div class="feature-card">
+            <form id="supportForm">
+                <label for="supportName">Your name</label>
+                <input
+                    type="text"
+                    id="supportName"
+                    placeholder="Enter your name"
+                    required
+                    style="width:100%;padding:12px;margin:10px 0;"
+                >
+
+                <label for="supportEmail">Your email</label>
+                <input
+                    type="email"
+                    id="supportEmail"
+                    placeholder="Enter your email"
+                    required
+                    style="width:100%;padding:12px;margin:10px 0;"
+                >
+
+                <label for="supportMessage">Your message</label>
+                <textarea
+                    id="supportMessage"
+                    placeholder="Describe your issue..."
+                    required
+                    rows="5"
+                    style="width:100%;padding:12px;margin:10px 0;"
+                ></textarea>
+
+                <button type="submit" class="btn">PREPARE EMAIL</button>
+            </form>
+
+            <p id="supportStatus"></p>
         </div>
+    </section>
 
-        <div class="faq">
-            <h3>3. How do I join tournaments?</h3>
-            <p>Visit the Tournaments page and watch for official registration announcements.</p>
+    <section class="player-section">
+        <div class="player-card">
+            <h2>STILL NEED <span>HELP?</span></h2>
+            <p>Visit our Contact page for more information.</p>
+            <a href="contact.html" class="btn">CONTACT US</a>
         </div>
+    </section>
 
-        <div class="faq">
-            <h3>4. How can I find games?</h3>
-            <p>Visit the Games page to explore the gaming library and use its search feature.</p>
-        </div>
-
-        <div class="faq">
-            <h3>5. Is the leaderboard live?</h3>
-            <p>No. The current leaderboard displays demonstration data. Live rankings require a connected backend.</p>
-        </div>
-
-        <div class="faq">
-            <h3>6. What if a page does not open?</h3>
-            <p>Check your internet connection and make sure the page address is correct.</p>
-        </div>
-
-    </div>
-</section>
-
-<section>
-    <h2>CONTACT SUPPORT</h2>
-
-    <div class="support-box">
-
-        <form id="supportForm">
-
-            <input
-                type="text"
-                id="supportName"
-                placeholder="Your name"
-                required
-            >
-
-            <input
-                type="email"
-                id="supportEmail"
-                placeholder="Your email"
-                required
-            >
-
-            <select id="supportCategory" required>
-                <option value="">Choose a topic</option>
-                <option>Account Help</option>
-                <option>Gaming Help</option>
-                <option>Website Problem</option>
-                <option>Other</option>
-            </select>
-
-            <textarea
-                id="supportMessage"
-                placeholder="Describe your problem..."
-                required
-            ></textarea>
-
-            <button class="btn" type="submit">
-                Prepare Support Message
-            </button>
-
-        </form>
-
-        <p class="support-note">
-            This demonstration form does not send messages to a server.
-            It will prepare an email draft using your email application.
-            Do not enter passwords or sensitive information.
-        </p>
-
-    </div>
-</section>
+</main>
 
 <footer>
-    <p>© <span class="current-year">2026</span> NEXUS GAMING | LEGENDKING883</p>
-    <p>PLAY. COMPETE. DOMINATE.</p>
+    <div class="container">
+        <h2>NEXUS <span>GAMING</span></h2>
+        <p>PLAY. COMPETE. DOMINATE.</p>
+        <p>© <span id="year"></span> NEXUS GAMING. All rights reserved.</p>
+    </div>
 </footer>
 
 <script src="script.js"></script>
@@ -195,19 +144,19 @@
     document.getElementById("supportForm").addEventListener("submit", function(event) {
         event.preventDefault();
 
-        const name = document.getElementById("supportName").value;
-        const email = document.getElementById("supportEmail").value;
-        const category = document.getElementById("supportCategory").value;
-        const message = document.getElementById("supportMessage").value;
+        const name = document.getElementById("supportName").value.trim();
+        const email = document.getElementById("supportEmail").value.trim();
+        const message = document.getElementById("supportMessage").value.trim();
 
-        const subject = encodeURIComponent("NEXUS GAMING Support - " + category);
-
+        const subject = encodeURIComponent("NEXUS GAMING Support Request");
         const body = encodeURIComponent(
             "Name: " + name +
             "\nEmail: " + email +
-            "\nCategory: " + category +
             "\n\nMessage:\n" + message
         );
+
+        document.getElementById("supportStatus").textContent =
+            "Your email application will open. Choose an email account to send your message.";
 
         window.location.href = "mailto:?subject=" + subject + "&body=" + body;
     });
