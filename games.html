@@ -65,56 +65,52 @@
 }
 
 .game-art {
-    height: 185px;
+    height: 190px;
+    position: relative;
     display: flex;
     align-items: center;
     justify-content: center;
-    background: linear-gradient(135deg, #31105c, #090912);
-    background-size: cover;
-    background-position: center;
-    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, #35145b, #090912);
+}
+
+.game-art img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 0;
+    transition: transform 0.5s;
+}
+
+.game-card:hover .game-art img {
+    transform: scale(1.08);
 }
 
 .game-art::after {
     content: "";
     position: absolute;
     inset: 0;
-    background: linear-gradient(transparent, #111020);
+    background: linear-gradient(
+        transparent 25%,
+        rgba(5, 5, 12, 0.85)
+    );
+    pointer-events: none;
 }
 
 .game-art span {
-    z-index: 1;
+    position: absolute;
+    z-index: 2;
+    bottom: 15px;
+    left: 12px;
+    right: 12px;
     font-family: 'Orbitron', sans-serif;
-    font-size: 30px;
+    font-size: 25px;
     font-weight: 900;
     color: white;
     text-align: center;
-    text-shadow: 0 0 18px #b46aff;
-    padding: 10px;
-}
-
-.minecraft {
-    background: linear-gradient(135deg, #205d32, #182e20, #493d29);
-}
-
-.gta {
-    background-image: url('https://cdn.cloudflare.steamstatic.com/steam/apps/271590/header.jpg');
-}
-
-.valorant {
-    background: linear-gradient(135deg, #a91f32, #40101e, #120b13);
-}
-
-.fortnite {
-    background: linear-gradient(135deg, #1767a9, #5435a1, #1b1239);
-}
-
-.forza {
-    background-image: url('https://cdn.cloudflare.steamstatic.com/steam/apps/1551360/header.jpg');
-}
-
-.cs2 {
-    background-image: url('https://cdn.cloudflare.steamstatic.com/steam/apps/730/header.jpg');
+    text-shadow: 0 0 15px #a855f7;
 }
 
 .game-info {
@@ -211,86 +207,122 @@
 
 <main class="games-container">
 
-    <div class="games-grid" id="gamesGrid">
+<div class="games-grid" id="gamesGrid">
 
-        <article class="game-card" data-name="minecraft">
-            <div class="game-art minecraft">
-                <span>MINECRAFT</span>
-            </div>
-            <div class="game-info">
-                <span class="game-tag">SANDBOX / SURVIVAL</span>
-                <h3>Minecraft</h3>
-                <p>Build, explore, survive and create your own incredible world.</p>
-                <a href="https://www.minecraft.net/" target="_blank" rel="noopener">OFFICIAL WEBSITE ↗</a>
-            </div>
-        </article>
+    <!-- MINECRAFT -->
+    <article class="game-card" data-name="minecraft">
+        <div class="game-art">
+            <img
+                src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1672970/header.jpg"
+                alt="Minecraft artwork"
+                onerror="this.style.display='none'"
+            >
+            <span>MINECRAFT</span>
+        </div>
+        <div class="game-info">
+            <span class="game-tag">SANDBOX / SURVIVAL</span>
+            <h3>Minecraft</h3>
+            <p>Build, explore, survive and create your own incredible world.</p>
+            <a href="https://www.minecraft.net/" target="_blank" rel="noopener">OFFICIAL WEBSITE ↗</a>
+        </div>
+    </article>
 
-        <article class="game-card" data-name="gta v grand theft auto">
-            <div class="game-art gta">
-                <span>GTA V</span>
-            </div>
-            <div class="game-info">
-                <span class="game-tag">ACTION / OPEN WORLD</span>
-                <h3>Grand Theft Auto V</h3>
-                <p>Explore Los Santos in an expansive open-world action adventure.</p>
-                <a href="https://www.rockstargames.com/gta-v" target="_blank" rel="noopener">OFFICIAL WEBSITE ↗</a>
-            </div>
-        </article>
+    <!-- GTA V -->
+    <article class="game-card" data-name="gta v grand theft auto">
+        <div class="game-art">
+            <img
+                src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/header.jpg"
+                alt="Grand Theft Auto V artwork"
+                onerror="this.style.display='none'"
+            >
+            <span>GTA V</span>
+        </div>
+        <div class="game-info">
+            <span class="game-tag">ACTION / OPEN WORLD</span>
+            <h3>Grand Theft Auto V</h3>
+            <p>Explore Los Santos in an expansive open-world action adventure.</p>
+            <a href="https://www.rockstargames.com/gta-v" target="_blank" rel="noopener">OFFICIAL WEBSITE ↗</a>
+        </div>
+    </article>
 
-        <article class="game-card" data-name="valorant">
-            <div class="game-art valorant">
-                <span>VALORANT</span>
-            </div>
-            <div class="game-info">
-                <span class="game-tag">TACTICAL SHOOTER</span>
-                <h3>Valorant</h3>
-                <p>Use strategy, precision and unique agent abilities to win.</p>
-                <a href="https://playvalorant.com/" target="_blank" rel="noopener">OFFICIAL WEBSITE ↗</a>
-            </div>
-        </article>
+    <!-- VALORANT -->
+    <article class="game-card" data-name="valorant">
+        <div class="game-art">
+            <img
+                src="https://images.igdb.com/igdb/image/upload/t_cover_big/co2mvt.jpg"
+                alt="Valorant artwork"
+                onerror="this.style.display='none'"
+            >
+            <span>VALORANT</span>
+        </div>
+        <div class="game-info">
+            <span class="game-tag">TACTICAL SHOOTER</span>
+            <h3>Valorant</h3>
+            <p>Use strategy, precision and unique agent abilities to win.</p>
+            <a href="https://playvalorant.com/" target="_blank" rel="noopener">OFFICIAL WEBSITE ↗</a>
+        </div>
+    </article>
 
-        <article class="game-card" data-name="fortnite">
-            <div class="game-art fortnite">
-                <span>FORTNITE</span>
-            </div>
-            <div class="game-info">
-                <span class="game-tag">BATTLE ROYALE</span>
-                <h3>Fortnite</h3>
-                <p>Battle, build and experience a constantly changing game world.</p>
-                <a href="https://www.fortnite.com/" target="_blank" rel="noopener">OFFICIAL WEBSITE ↗</a>
-            </div>
-        </article>
+    <!-- FORTNITE -->
+    <article class="game-card" data-name="fortnite">
+        <div class="game-art">
+            <img
+                src="https://cdn2.unrealengine.com/fortnite-og-social-1920x1080-1920x1080-5c2f6a4a9f7a.jpg"
+                alt="Fortnite artwork"
+                onerror="this.style.display='none'"
+            >
+            <span>FORTNITE</span>
+        </div>
+        <div class="game-info">
+            <span class="game-tag">BATTLE ROYALE</span>
+            <h3>Fortnite</h3>
+            <p>Battle, build and experience a constantly changing game world.</p>
+            <a href="https://www.fortnite.com/" target="_blank" rel="noopener">OFFICIAL WEBSITE ↗</a>
+        </div>
+    </article>
 
-        <article class="game-card" data-name="forza horizon 5 forza">
-            <div class="game-art forza">
-                <span>FORZA HORIZON 5</span>
-            </div>
-            <div class="game-info">
-                <span class="game-tag">RACING</span>
-                <h3>Forza Horizon 5</h3>
-                <p>Race through a beautiful open-world recreation of Mexico.</p>
-                <a href="https://forza.net/" target="_blank" rel="noopener">OFFICIAL WEBSITE ↗</a>
-            </div>
-        </article>
+    <!-- FORZA HORIZON 5 -->
+    <article class="game-card" data-name="forza horizon 5 forza">
+        <div class="game-art">
+            <img
+                src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/header.jpg"
+                alt="Forza Horizon 5 artwork"
+                onerror="this.style.display='none'"
+            >
+            <span>FORZA HORIZON 5</span>
+        </div>
+        <div class="game-info">
+            <span class="game-tag">RACING</span>
+            <h3>Forza Horizon 5</h3>
+            <p>Race through a beautiful open-world recreation of Mexico.</p>
+            <a href="https://forza.net/" target="_blank" rel="noopener">OFFICIAL WEBSITE ↗</a>
+        </div>
+    </article>
 
-        <article class="game-card" data-name="counter strike 2 cs2">
-            <div class="game-art cs2">
-                <span>COUNTER-STRIKE 2</span>
-            </div>
-            <div class="game-info">
-                <span class="game-tag">COMPETITIVE FPS</span>
-                <h3>Counter-Strike 2</h3>
-                <p>Compete in tactical team-based matches that test your skills.</p>
-                <a href="https://www.counter-strike.net/cs2" target="_blank" rel="noopener">OFFICIAL WEBSITE ↗</a>
-            </div>
-        </article>
+    <!-- COUNTER-STRIKE 2 -->
+    <article class="game-card" data-name="counter strike 2 cs2">
+        <div class="game-art">
+            <img
+                src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/header.jpg"
+                alt="Counter-Strike 2 artwork"
+                onerror="this.style.display='none'"
+            >
+            <span>COUNTER-STRIKE 2</span>
+        </div>
+        <div class="game-info">
+            <span class="game-tag">COMPETITIVE FPS</span>
+            <h3>Counter-Strike 2</h3>
+            <p>Compete in tactical team-based matches that test your skills.</p>
+            <a href="https://www.counter-strike.net/cs2" target="_blank" rel="noopener">OFFICIAL WEBSITE ↗</a>
+        </div>
+    </article>
 
-    </div>
+</div>
 
-    <div class="no-results" id="noResults">
-        <h3>No games found!</h3>
-        <p>Try searching for another game.</p>
-    </div>
+<div class="no-results" id="noResults">
+    <h3>No games found!</h3>
+    <p>Try searching for another game.</p>
+</div>
 
 </main>
 
@@ -312,15 +344,14 @@ searchBox.addEventListener("input", function() {
     let visibleCount = 0;
 
     gameCards.forEach(function(card) {
-        const name = card.dataset.name;
-        const visible = name.includes(search);
-
+        const visible = card.dataset.name.includes(search);
         card.style.display = visible ? "" : "none";
 
         if (visible) visibleCount++;
     });
 
-    noResults.style.display = visibleCount === 0 ? "block" : "none";
+    noResults.style.display =
+        visibleCount === 0 ? "block" : "none";
 });
 </script>
 
