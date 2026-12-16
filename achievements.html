@@ -6,251 +6,138 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Achievements | NEXUS GAMING</title>
     <link rel="stylesheet" href="style.css">
-
-    <style>
-        .achievement-hero {
-            padding: 75px 20px;
-            text-align: center;
-            background: radial-gradient(circle, #35105e, #080812 75%);
-        }
-
-        .achievement-hero h1 {
-            color: #c78cff;
-            font-size: clamp(36px, 6vw, 60px);
-        }
-
-        .achievement-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 22px;
-        }
-
-        .achievement-card {
-            background: #17172b;
-            border: 1px solid #8c35ff;
-            border-radius: 13px;
-            padding: 25px;
-            text-align: center;
-            transition: 0.3s;
-        }
-
-        .achievement-card:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 0 22px #8c35ff88;
-        }
-
-        .achievement-icon {
-            font-size: 48px;
-            margin-bottom: 12px;
-        }
-
-        .achievement-card h3 {
-            color: #c78cff;
-        }
-
-        .achievement-card p {
-            margin: 10px 0;
-        }
-
-        .xp-reward {
-            color: #ffd700;
-            font-weight: bold;
-        }
-
-        .achievement-status {
-            color: #aaffaa;
-            font-size: 13px;
-            font-weight: bold;
-        }
-
-        .locked {
-            opacity: 0.65;
-        }
-
-        .locked .achievement-status {
-            color: #ff9999;
-        }
-
-        .progress-track {
-            height: 10px;
-            background: #333;
-            border-radius: 20px;
-            overflow: hidden;
-            margin-top: 12px;
-        }
-
-        .progress-fill {
-            height: 100%;
-            background: linear-gradient(90deg, #8c35ff, #d49cff);
-        }
-
-        .achievement-note {
-            color: #aaa;
-            font-size: 13px;
-            margin-top: 20px;
-        }
-    </style>
 </head>
-
 <body>
 
 <header>
-    <h2>NEXUS GAMING</h2>
-
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="games.html">Games</a>
-        <a href="profile.html">Profile</a>
-        <a href="dashboard.html">Dashboard</a>
-        <a href="achievements.html">Achievements</a>
-        <a href="leaderboard.html">Leaderboard</a>
-        <a href="community.html">Community</a>
-        <a href="tournaments.html">Tournaments</a>
-        <a href="news.html">News</a>
-        <a href="support.html">Support</a>
-        <a href="settings.html">Settings</a>
-    </nav>
+    <div class="container">
+        <h1 class="logo">NEXUS <span>GAMING</span></h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="games.html">Games</a>
+            <a href="profile.html">Profile</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="achievements.html">Achievements</a>
+            <a href="leaderboard.html">Leaderboard</a>
+            <a href="community.html">Community</a>
+            <a href="tournaments.html">Tournaments</a>
+            <a href="news.html">News</a>
+            <a href="support.html">Support</a>
+            <a href="contact.html">Contact</a>
+            <a href="settings.html">Settings</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+        </nav>
+    </div>
 </header>
 
-<section class="achievement-hero">
-    <h1>HALL OF ACHIEVEMENTS</h1>
-    <p>EVERY LEGEND HAS A BEGINNING.</p>
-    <p>Complete challenges and earn your place in NEXUS.</p>
-</section>
+<main class="container">
 
-<section>
-    <h2>YOUR ACHIEVEMENT STATS</h2>
+    <section class="page-heading">
+        <h2>YOUR <span>ACHIEVEMENTS</span></h2>
+        <p>Every legend has a story. Build yours.</p>
+    </section>
 
-    <div class="achievement-grid">
+    <section>
+        <h2 class="section-title">ACHIEVEMENT <span>SUMMARY</span></h2>
 
-        <div class="achievement-card">
-            <div class="achievement-icon">🏆</div>
-            <h3>UNLOCKED</h3>
-            <p>3 achievements</p>
-        </div>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <h3>03</h3>
+                <p>UNLOCKED</p>
+            </div>
 
-        <div class="achievement-card">
-            <div class="achievement-icon">🔒</div>
-            <h3>LOCKED</h3>
-            <p>5 achievements</p>
-        </div>
+            <div class="feature-card">
+                <h3>06</h3>
+                <p>LOCKED</p>
+            </div>
 
-        <div class="achievement-card">
-            <div class="achievement-icon">⚡</div>
-            <h3>XP REWARDS</h3>
-            <p>Earn XP through challenges</p>
-        </div>
-
-    </div>
-    <p class="achievement-note">
-        Demonstration achievement records. No live progress is being tracked yet.
-    </p>
-</section>
-
-<section>
-    <h2>BEGINNER ACHIEVEMENTS</h2>
-
-    <div class="achievement-grid">
-
-        <div class="achievement-card">
-            <div class="achievement-icon">👑</div>
-            <h3>FIRST PLAYER</h3>
-            <p>Create your player profile.</p>
-            <p class="xp-reward">+100 XP</p>
-            <p class="achievement-status">UNLOCKED - DEMO</p>
-        </div>
-
-        <div class="achievement-card">
-            <div class="achievement-icon">🎮</div>
-            <h3>GAME EXPLORER</h3>
-            <p>Explore the gaming library.</p>
-            <p class="xp-reward">+150 XP</p>
-            <p class="achievement-status">UNLOCKED - DEMO</p>
-        </div>
-
-        <div class="achievement-card">
-            <div class="achievement-icon">⚡</div>
-            <h3>ROOKIE RISING</h3>
-            <p>Begin your NEXUS journey.</p>
-            <p class="xp-reward">+250 XP</p>
-            <p class="achievement-status">UNLOCKED - DEMO</p>
-        </div>
-
-    </div>
-</section>
-
-<section>
-    <h2>INTERMEDIATE ACHIEVEMENTS</h2>
-
-    <div class="achievement-grid">
-
-        <div class="achievement-card locked">
-            <div class="achievement-icon">🔥</div>
-            <h3>RISING STAR</h3>
-            <p>Reach level 5.</p>
-            <p class="xp-reward">+500 XP</p>
-            <p class="achievement-status">LOCKED</p>
-            <div class="progress-track">
-                <div class="progress-fill" style="width:20%"></div>
+            <div class="feature-card">
+                <h3>500 XP</h3>
+                <p>XP EARNED</p>
             </div>
         </div>
+    </section>
 
-        <div class="achievement-card locked">
-            <div class="achievement-icon">🏅</div>
-            <h3>COMPETITOR</h3>
-            <p>Participate in 5 tournaments.</p>
-            <p class="xp-reward">+750 XP</p>
-            <p class="achievement-status">LOCKED</p>
-            <div class="progress-track">
-                <div class="progress-fill" style="width:0%"></div>
+    <section>
+        <h2 class="section-title">UNLOCKED <span>ACHIEVEMENTS</span></h2>
+
+        <div class="feature-grid">
+            <div class="feature-card">
+                <h3>🏆 First Steps</h3>
+                <p>Welcome to NEXUS GAMING.</p>
+                <span>+100 XP</span>
+                <p>UNLOCKED</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>🎮 Game Explorer</h3>
+                <p>Explore the gaming universe.</p>
+                <span>+200 XP</span>
+                <p>UNLOCKED</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>👑 Rising Legend</h3>
+                <p>Begin your journey to greatness.</p>
+                <span>+200 XP</span>
+                <p>UNLOCKED</p>
             </div>
         </div>
+    </section>
 
-        <div class="achievement-card locked">
-            <div class="achievement-icon">🌐</div>
-            <h3>COMMUNITY HERO</h3>
-            <p>Become an active community member.</p>
-            <p class="xp-reward">+500 XP</p>
-            <p class="achievement-status">LOCKED</p>
-            <div class="progress-track">
-                <div class="progress-fill" style="width:10%"></div>
+    <section>
+        <h2 class="section-title">LOCKED <span>ACHIEVEMENTS</span></h2>
+
+        <div class="feature-grid">
+            <div class="feature-card">
+                <h3>🔒 Champion</h3>
+                <p>Reach Level 10.</p>
+                <span>+500 XP</span>
+            </div>
+
+            <div class="feature-card">
+                <h3>🔒 Tournament Master</h3>
+                <p>Participate in a tournament.</p>
+                <span>+300 XP</span>
+            </div>
+
+            <div class="feature-card">
+                <h3>🔒 Social Gamer</h3>
+                <p>Connect with the community.</p>
+                <span>+200 XP</span>
+            </div>
+
+            <div class="feature-card">
+                <h3>🔒 Elite Player</h3>
+                <p>Reach Level 25.</p>
+                <span>+1000 XP</span>
+            </div>
+
+            <div class="feature-card">
+                <h3>🔒 Legend</h3>
+                <p>Reach the highest rank.</p>
+                <span>+2000 XP</span>
+            </div>
+
+            <div class="feature-card">
+                <h3>🔒 Ultimate Gamer</h3>
+                <p>Unlock every achievement.</p>
+                <span>+3000 XP</span>
             </div>
         </div>
+    </section>
 
-    </div>
-</section>
-
-<section>
-    <h2>LEGEND ACHIEVEMENTS</h2>
-
-    <div class="achievement-grid">
-
-        <div class="achievement-card locked">
-            <div class="achievement-icon">💎</div>
-            <h3>NEXUS LEGEND</h3>
-            <p>Reach level 50.</p>
-            <p class="xp-reward">+5000 XP</p>
-            <p class="achievement-status">LOCKED</p>
-        </div>
-
-        <div class="achievement-card locked">
-            <div class="achievement-icon">👑</div>
-            <h3>ULTIMATE CHAMPION</h3>
-            <p>Reach the highest competitive rank.</p>
-            <p class="xp-reward">+10000 XP</p>
-            <p class="achievement-status">LOCKED</p>
-        </div>
-
-    </div>
-</section>
+</main>
 
 <footer>
-    <h3>NEXUS GAMING</h3>
-    <p>PLAY. COMPETE. DOMINATE.</p>
-    <p>© <span class="current-year">2026</span> NEXUS GAMING | LEGENDKING883</p>
+    <div class="container">
+        <h2>NEXUS <span>GAMING</span></h2>
+        <p>PLAY. COMPETE. DOMINATE.</p>
+        <p>© <span id="year"></span> NEXUS GAMING. All rights reserved.</p>
+    </div>
 </footer>
 
 <script src="script.js"></script>
-
 </body>
 </html>
