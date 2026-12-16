@@ -6,139 +6,107 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Community | NEXUS GAMING</title>
     <link rel="stylesheet" href="style.css">
-
-    <style>
-        .community {
-            max-width: 950px;
-            margin: 55px auto;
-            padding: 25px;
-        }
-
-        .community h1 {
-            text-align: center;
-            color: #c78cff;
-            margin-bottom: 12px;
-        }
-
-        .intro {
-            text-align: center;
-            color: #aaa;
-            margin-bottom: 35px;
-        }
-
-        .community-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-            gap: 20px;
-        }
-
-        .community-card {
-            background: #17172b;
-            border: 1px solid #7540a8;
-            border-radius: 12px;
-            padding: 25px;
-            transition: 0.3s;
-        }
-
-        .community-card:hover {
-            transform: translateY(-7px);
-            box-shadow: 0 0 20px #8c35ff;
-        }
-
-        .community-card h2 {
-            color: #c78cff;
-            margin-bottom: 15px;
-        }
-
-        .community-card p {
-            color: #ddd;
-            line-height: 1.7;
-        }
-
-        .announcement {
-            margin-top: 30px;
-            padding: 25px;
-            background: #25203b;
-            border-left: 4px solid #a64dff;
-            border-radius: 8px;
-        }
-
-        .announcement h2 {
-            color: #c78cff;
-            margin-bottom: 12px;
-        }
-    </style>
 </head>
-
 <body>
 
 <header>
-    <h2>👑 NEXUS GAMING</h2>
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="profile.html">Profile</a>
-        <a href="leaderboard.html">Leaderboard</a>
-    </nav>
+    <div class="container">
+        <h1 class="logo">NEXUS <span>GAMING</span></h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="games.html">Games</a>
+            <a href="profile.html">Profile</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="achievements.html">Achievements</a>
+            <a href="leaderboard.html">Leaderboard</a>
+            <a href="community.html">Community</a>
+            <a href="tournaments.html">Tournaments</a>
+            <a href="news.html">News</a>
+            <a href="support.html">Support</a>
+            <a href="contact.html">Contact</a>
+            <a href="settings.html">Settings</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+        </nav>
+    </div>
 </header>
 
-<main class="community">
+<main class="container">
 
-    <h1>🌐 GAMING COMMUNITY</h1>
+    <section class="page-heading">
+        <h2>THE GAMING <span>COMMUNITY</span></h2>
+        <p>One community. Countless legends.</p>
+    </section>
 
-    <p class="intro">
-        CONNECT. PLAY. COMPETE. BELONG.
-    </p>
+    <section>
+        <h2 class="section-title">WELCOME TO <span>NEXUS</span></h2>
 
-    <div class="community-grid">
+        <div class="feature-grid">
+            <div class="feature-card">
+                <h3>🎮 Gaming Zone</h3>
+                <p>Share your favourite games and gaming experiences.</p>
+            </div>
 
-        <div class="community-card">
-            <h2>🎮 Gaming Zone</h2>
+            <div class="feature-card">
+                <h3>🏆 Tournament Zone</h3>
+                <p>Discover upcoming gaming competitions.</p>
+                <a href="tournaments.html" class="btn">EXPLORE</a>
+            </div>
+
+            <div class="feature-card">
+                <h3>👥 Meet Gamers</h3>
+                <p>Discover other players in the NEXUS universe.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>📰 Gaming News</h3>
+                <p>Keep up with gaming announcements.</p>
+                <a href="news.html" class="btn">READ NEWS</a>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2 class="section-title">COMMUNITY <span>ANNOUNCEMENTS</span></h2>
+
+        <div class="feature-card">
+            <h3>🚀 Welcome to NEXUS GAMING!</h3>
             <p>
-                Discover gaming categories, explore new games
-                and share your passion for gaming.
+                Our gaming universe is growing.
+                Explore the website, discover games
+                and get ready for future community events.
             </p>
+            <span>OFFICIAL ANNOUNCEMENT</span>
         </div>
 
-        <div class="community-card">
-            <h2>🏆 Tournaments</h2>
+        <div class="feature-card">
+            <h3>🏆 Tournament Updates</h3>
             <p>
-                Stay updated with upcoming competitions
-                and gaming challenges.
+                Keep an eye on our tournament page
+                for planned competitions.
             </p>
+            <a href="tournaments.html" class="btn">VIEW TOURNAMENTS</a>
         </div>
+    </section>
 
-        <div class="community-card">
-            <h2>👥 Meet Gamers</h2>
-            <p>
-                Discover other players and become part
-                of the NEXUS community.
-            </p>
+    <section class="player-section">
+        <div class="player-card">
+            <h2>READY TO JOIN THE <span>COMMUNITY?</span></h2>
+            <p>Create your player identity and start exploring.</p>
+            <a href="register.html" class="btn">JOIN NEXUS</a>
         </div>
-
-        <div class="community-card">
-            <h2>🔥 Gaming News</h2>
-            <p>
-                Find announcements and updates
-                from the NEXUS GAMING platform.
-            </p>
-        </div>
-
-    </div>
-
-    <div class="announcement">
-        <h2>📢 NEXUS ANNOUNCEMENT</h2>
-        <p>
-            Welcome to NEXUS GAMING!
-            Our gaming community is growing.
-            Stay tuned for future events and updates.
-        </p>
-    </div>
+    </section>
 
 </main>
 
 <footer>
-    © 2026 NEXUS GAMING | LEGENDKING883
+    <div class="container">
+        <h2>NEXUS <span>GAMING</span></h2>
+        <p>PLAY. COMPETE. DOMINATE.</p>
+        <p>© <span id="year"></span> NEXUS GAMING. All rights reserved.</p>
+    </div>
 </footer>
 
+<script src="script.js"></script>
 </body>
 </html>
