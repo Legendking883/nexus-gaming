@@ -6,161 +6,118 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gaming News | NEXUS GAMING</title>
     <link rel="stylesheet" href="style.css">
-
-    <style>
-        .news-hero {
-            padding: 85px 20px;
-            text-align: center;
-            background: radial-gradient(circle, #35105e, #080812 75%);
-        }
-
-        .news-hero h1 {
-            font-size: clamp(38px, 6vw, 65px);
-            color: #c78cff;
-        }
-
-        .news-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-            gap: 25px;
-        }
-
-        .news-card {
-            background: #17172b;
-            padding: 30px;
-            border: 1px solid #8c35ff;
-            border-radius: 14px;
-            transition: 0.3s;
-            text-align: left;
-        }
-
-        .news-card:hover {
-            transform: translateY(-7px);
-            box-shadow: 0 0 25px #8c35ff88;
-        }
-
-        .news-card h2 {
-            color: #c78cff;
-        }
-
-        .news-tag {
-            color: #ffd700;
-            font-size: 12px;
-            letter-spacing: 2px;
-            font-weight: bold;
-        }
-
-        .news-date {
-            color: #999;
-            font-size: 13px;
-        }
-
-        .news-card p {
-            margin: 12px 0;
-        }
-
-        .announcement {
-            background: #211337;
-            border-left: 4px solid #a855ff;
-            padding: 25px;
-            border-radius: 8px;
-            max-width: 850px;
-            margin: auto;
-        }
-    </style>
 </head>
-
 <body>
 
 <header>
-    <h2>NEXUS GAMING</h2>
-
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="games.html">Games</a>
-        <a href="profile.html">Profile</a>
-        <a href="leaderboard.html">Leaderboard</a>
-        <a href="community.html">Community</a>
-        <a href="tournaments.html">Tournaments</a>
-        <a href="news.html">News</a>
-    </nav>
+    <div class="container">
+        <h1 class="logo">NEXUS <span>GAMING</span></h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="games.html">Games</a>
+            <a href="profile.html">Profile</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="achievements.html">Achievements</a>
+            <a href="leaderboard.html">Leaderboard</a>
+            <a href="community.html">Community</a>
+            <a href="tournaments.html">Tournaments</a>
+            <a href="news.html">News</a>
+            <a href="support.html">Support</a>
+            <a href="contact.html">Contact</a>
+            <a href="settings.html">Settings</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+        </nav>
+    </div>
 </header>
 
-<section class="news-hero">
-    <h1>GAMING NEWS</h1>
-    <p>YOUR WORLD. YOUR GAMES. YOUR UPDATES.</p>
-    <p>Welcome to the NEXUS Gaming Newsroom.</p>
-</section>
+<main class="container">
 
-<section>
-    <h2>FEATURED STORIES</h2>
+    <section class="page-heading">
+        <h2>GAMING <span>NEWS</span></h2>
+        <p>Discover stories from the gaming universe.</p>
+    </section>
 
-    <div class="news-grid">
+    <section>
+        <h2 class="section-title">FEATURED <span>STORIES</span></h2>
 
-        <article class="news-card">
-            <span class="news-tag">MINECRAFT</span>
-            <h2>Explore the Minecraft Universe</h2>
-            <p>Discover new building ideas, survival challenges and adventures.</p>
-            <p class="news-date">NEXUS Gaming Feature</p>
-        </article>
+        <div class="feature-grid">
 
-        <article class="news-card">
-            <span class="news-tag">COMPETITIVE</span>
-            <h2>Enter the Competition</h2>
-            <p>Get ready for exciting challenges in the NEXUS Tournament Arena.</p>
-            <p class="news-date">NEXUS Gaming Announcement</p>
-        </article>
+            <article class="feature-card">
+                <h2>⛏️</h2>
+                <span>GAME SPOTLIGHT</span>
+                <h3>THE WORLD OF MINECRAFT</h3>
+                <p>
+                    Explore endless possibilities, build incredible
+                    creations and survive in a world of adventure.
+                </p>
+            </article>
 
-        <article class="news-card">
-            <span class="news-tag">COMMUNITY</span>
-            <h2>Welcome to the Community</h2>
-            <p>Connect with other gamers and share your favourite gaming moments.</p>
-            <p class="news-date">NEXUS Gaming Feature</p>
-        </article>
+            <article class="feature-card">
+                <h2>🎯</h2>
+                <span>COMPETITIVE GAMING</span>
+                <h3>THE VALORANT ARENA</h3>
+                <p>
+                    Strategy, teamwork and precision make
+                    competitive gaming exciting.
+                </p>
+            </article>
 
-        <article class="news-card">
-            <span class="news-tag">PC GAMING</span>
-            <h2>Build Your Gaming Setup</h2>
-            <p>Discover gaming hardware, accessories and setup inspiration.</p>
-            <p class="news-date">Gaming Feature</p>
-        </article>
+            <article class="feature-card">
+                <h2>🏎️</h2>
+                <span>RACING ZONE</span>
+                <h3>THE NEED FOR SPEED</h3>
+                <p>
+                    Discover racing games and experience
+                    high-speed virtual competition.
+                </p>
+            </article>
 
-        <article class="news-card">
-            <span class="news-tag">UPDATES</span>
-            <h2>Website Development</h2>
-            <p>NEXUS GAMING is growing with new pages and features.</p>
-            <p class="news-date">Development Update</p>
-        </article>
+        </div>
+    </section>
 
-        <article class="news-card">
-            <span class="news-tag">GAMING LIFE</span>
-            <h2>Play. Compete. Dominate.</h2>
-            <p>Every great gamer starts somewhere. Make your next move count.</p>
-            <p class="news-date">NEXUS Gaming Feature</p>
-        </article>
+    <section>
+        <h2 class="section-title">NEXUS <span>ANNOUNCEMENTS</span></h2>
 
-    </div>
-</section>
+        <div class="feature-card">
+            <h3>🚀 NEXUS GAMING IS GROWING!</h3>
+            <p>
+                Explore our gaming pages, build your player profile
+                and discover everything the NEXUS universe offers.
+            </p>
+            <span>COMMUNITY UPDATE</span>
+        </div>
 
-<section>
-    <h2>LATEST ANNOUNCEMENT</h2>
+        <div class="feature-card">
+            <h3>🏆 TOURNAMENTS ARE COMING</h3>
+            <p>
+                Planned gaming competitions are being showcased.
+                Stay tuned for future updates.
+            </p>
+            <a href="tournaments.html" class="btn">VIEW TOURNAMENTS</a>
+        </div>
 
-    <div class="announcement">
-        <h3>NEXUS GAMING IS EXPANDING!</h3>
-        <p>
-            New gaming pages, tournaments, community features
-            and player experiences are being developed.
-        </p>
-        <p>Stay tuned for more updates.</p>
-    </div>
-</section>
+    </section>
+
+    <section class="player-section">
+        <div class="player-card">
+            <h2>STAY CONNECTED WITH <span>NEXUS</span></h2>
+            <p>Explore the community and discover more.</p>
+            <a href="community.html" class="btn">VISIT COMMUNITY</a>
+            <a href="games.html" class="btn">EXPLORE GAMES</a>
+        </div>
+    </section>
+
+</main>
 
 <footer>
-    <p>© <span class="current-year">2026</span> NEXUS GAMING | LEGENDKING883</p>
-    <p>PLAY. COMPETE. DOMINATE.</p>
+    <div class="container">
+        <h2>NEXUS <span>GAMING</span></h2>
+        <p>PLAY. COMPETE. DOMINATE.</p>
+        <p>© <span id="year"></span> NEXUS GAMING. All rights reserved.</p>
+    </div>
 </footer>
 
 <script src="script.js"></script>
-
 </body>
 </html>
