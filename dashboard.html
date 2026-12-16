@@ -4,224 +4,137 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Player Dashboard | NEXUS GAMING</title>
+    <title>Dashboard | NEXUS GAMING</title>
     <link rel="stylesheet" href="style.css">
-
-    <style>
-        .dashboard-hero {
-            text-align: center;
-            padding: 65px 20px;
-            background: radial-gradient(circle, #35105e, #080812 75%);
-        }
-
-        .dashboard-hero h1 {
-            color: #c78cff;
-            font-size: clamp(35px, 6vw, 55px);
-        }
-
-        .player-name {
-            font-size: 28px;
-            letter-spacing: 4px;
-            color: white;
-            text-shadow: 0 0 15px #8c35ff;
-        }
-
-        .dashboard-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-            gap: 22px;
-        }
-
-        .dashboard-card {
-            background: #17172b;
-            border: 1px solid #8c35ff;
-            border-radius: 13px;
-            padding: 25px;
-            text-align: center;
-            transition: 0.3s;
-        }
-
-        .dashboard-card:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 0 22px #8c35ff88;
-        }
-
-        .dashboard-card h3 {
-            color: #c78cff;
-            margin-bottom: 12px;
-        }
-
-        .stat-number {
-            font-size: 32px;
-            color: #ffd700;
-            font-weight: bold;
-        }
-
-        .xp-container {
-            background: #333;
-            height: 13px;
-            border-radius: 20px;
-            overflow: hidden;
-            margin: 15px 0;
-        }
-
-        .xp-bar {
-            width: 50%;
-            height: 100%;
-            background: linear-gradient(90deg, #8c35ff, #d49cff);
-        }
-
-        .achievement {
-            background: #211337;
-            padding: 15px;
-            border-radius: 9px;
-            border: 1px solid #54218b;
-            margin: 10px 0;
-            text-align: left;
-        }
-
-        .achievement strong {
-            color: #ffd700;
-        }
-
-        .dashboard-links {
-            display: flex;
-            justify-content: center;
-            gap: 15px;
-            flex-wrap: wrap;
-            margin-top: 25px;
-        }
-
-        .demo-note {
-            color: #aaa;
-            font-size: 13px;
-            margin-top: 20px;
-        }
-    </style>
 </head>
-
 <body>
 
 <header>
-    <h2>NEXUS GAMING</h2>
-
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="games.html">Games</a>
-        <a href="profile.html">Profile</a>
-        <a href="dashboard.html">Dashboard</a>
-        <a href="leaderboard.html">Leaderboard</a>
-        <a href="community.html">Community</a>
-        <a href="tournaments.html">Tournaments</a>
-        <a href="news.html">News</a>
-        <a href="support.html">Support</a>
-        <a href="settings.html">Settings</a>
-        <a href="login.html">Login</a>
-        <a href="register.html">Register</a>
-    </nav>
+    <div class="container">
+        <h1 class="logo">NEXUS <span>GAMING</span></h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="games.html">Games</a>
+            <a href="profile.html">Profile</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="achievements.html">Achievements</a>
+            <a href="leaderboard.html">Leaderboard</a>
+            <a href="community.html">Community</a>
+            <a href="tournaments.html">Tournaments</a>
+            <a href="news.html">News</a>
+            <a href="support.html">Support</a>
+            <a href="contact.html">Contact</a>
+            <a href="settings.html">Settings</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+        </nav>
+    </div>
 </header>
 
-<section class="dashboard-hero">
-    <h1>PLAYER DASHBOARD</h1>
-    <p>WELCOME BACK, GAMER!</p>
-    <br>
-    <div class="player-name">LEGENDKING883</div>
-    <p>NEXUS GAMING PLAYER</p>
-</section>
+<main class="container">
 
-<section>
-    <h2>YOUR GAMING STATISTICS</h2>
+    <section class="page-heading">
+        <h2>PLAYER <span>DASHBOARD</span></h2>
+        <p>Welcome back, Legendking883!</p>
+    </section>
 
-    <div class="dashboard-grid">
+    <section class="player-section">
+        <div class="player-card">
+            <h2>👑 LEGENDKING883</h2>
+            <p>YOUR NEXUS GAMING OVERVIEW</p>
+            <span class="rank">ROOKIE</span>
 
-        <div class="dashboard-card">
-            <h3>⭐ PLAYER LEVEL</h3>
-            <div class="stat-number">01</div>
-            <p>ROOKIE</p>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3>01</h3>
+                    <p>PLAYER LEVEL</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>500</h3>
+                    <p>TOTAL XP</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>ROOKIE</h3>
+                    <p>CURRENT RANK</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>03</h3>
+                    <p>FAVOURITE GAMES</p>
+                </div>
+            </div>
         </div>
+    </section>
 
-        <div class="dashboard-card">
-            <h3>⚡ TOTAL XP</h3>
-            <div class="stat-number">500</div>
-            <p>Experience Points</p>
+    <section>
+        <h2 class="section-title">LEVEL <span>PROGRESS</span></h2>
+        <div class="feature-card">
+            <h3>LEVEL 01 → LEVEL 02</h3>
+            <p>500 / 1000 XP</p>
+            <div style="background:#333;height:15px;border-radius:20px;overflow:hidden;">
+                <div style="width:50%;height:15px;background:#a855f7;border-radius:20px;"></div>
+            </div>
+            <p>50% COMPLETE</p>
         </div>
+    </section>
 
-        <div class="dashboard-card">
-            <h3>🏆 RANK</h3>
-            <div class="stat-number">ROOKIE</div>
-            <p>Starting Rank</p>
+    <section>
+        <h2 class="section-title">FAVOURITE <span>GAMES</span></h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <h3>⛏️ Minecraft</h3>
+                <p>Adventure / Sandbox</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>🚗 GTA V</h3>
+                <p>Open World</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>🎯 Valorant</h3>
+                <p>Competitive FPS</p>
+            </div>
         </div>
+    </section>
 
-        <div class="dashboard-card">
-            <h3>🎮 FAVOURITE GAMES</h3>
-            <div class="stat-number">03</div>
-            <p>Minecraft, GTA V, Valorant</p>
+    <section>
+        <h2 class="section-title">QUICK <span>ACCESS</span></h2>
+        <div class="feature-grid">
+            <a href="achievements.html" class="feature-card">
+                <h3>⭐ Achievements</h3>
+                <p>View your milestones.</p>
+            </a>
+
+            <a href="leaderboard.html" class="feature-card">
+                <h3>🏆 Leaderboard</h3>
+                <p>See player rankings.</p>
+            </a>
+
+            <a href="tournaments.html" class="feature-card">
+                <h3>🎮 Tournaments</h3>
+                <p>Explore competitions.</p>
+            </a>
+
+            <a href="settings.html" class="feature-card">
+                <h3>⚙️ Settings</h3>
+                <p>Manage preferences.</p>
+            </a>
         </div>
+    </section>
 
-    </div>
-
-    <p class="demo-note">
-        Demonstration statistics only. These are not live player records.
-    </p>
-</section>
-
-<section>
-    <h2>YOUR XP PROGRESS</h2>
-
-    <div class="dashboard-card">
-        <h3>LEVEL 1 PROGRESS</h3>
-        <p>500 / 1000 XP</p>
-
-        <div class="xp-container">
-            <div class="xp-bar"></div>
-        </div>
-
-        <p>500 XP remaining to reach the next level!</p>
-    </div>
-</section>
-
-<section>
-    <h2>ACHIEVEMENTS</h2>
-
-    <div class="dashboard-grid">
-
-        <div class="achievement">
-            <strong>👑 FIRST PLAYER</strong>
-            <p>Created your NEXUS player profile.</p>
-        </div>
-
-        <div class="achievement">
-            <strong>🎮 GAME EXPLORER</strong>
-            <p>Started exploring the game library.</p>
-        </div>
-
-        <div class="achievement">
-            <strong>⚡ ROOKIE RISING</strong>
-            <p>Started your gaming journey.</p>
-        </div>
-
-    </div>
-</section>
-
-<section>
-    <h2>QUICK ACCESS</h2>
-
-    <div class="dashboard-links">
-        <a href="profile.html" class="btn">MY PROFILE</a>
-        <a href="games.html" class="btn">EXPLORE GAMES</a>
-        <a href="leaderboard.html" class="btn">LEADERBOARD</a>
-        <a href="tournaments.html" class="btn">TOURNAMENTS</a>
-        <a href="settings.html" class="btn">SETTINGS</a>
-    </div>
-</section>
+</main>
 
 <footer>
-    <h3>NEXUS GAMING</h3>
-    <p>PLAY. COMPETE. DOMINATE.</p>
-    <p>© <span class="current-year">2026</span> NEXUS GAMING | LEGENDKING883</p>
+    <div class="container">
+        <h2>NEXUS <span>GAMING</span></h2>
+        <p>PLAY. COMPETE. DOMINATE.</p>
+        <p>© <span id="year"></span> NEXUS GAMING. All rights reserved.</p>
+    </div>
 </footer>
 
 <script src="script.js"></script>
-
 </body>
 </html>
