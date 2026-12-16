@@ -6,208 +6,128 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Games | NEXUS GAMING</title>
     <link rel="stylesheet" href="style.css">
-
-    <style>
-        .library {
-            max-width: 1100px;
-            margin: 50px auto;
-            padding: 25px;
-        }
-
-        .library h1 {
-            text-align: center;
-            color: #c78cff;
-            font-size: 38px;
-        }
-
-        .library-intro {
-            text-align: center;
-            color: #aaa;
-            margin: 15px 0 30px;
-        }
-
-        .search-box {
-            display: block;
-            width: 100%;
-            max-width: 550px;
-            margin: 0 auto 35px;
-            padding: 15px;
-            background: #17172b;
-            border: 1px solid #8c35ff;
-            border-radius: 8px;
-            color: white;
-            font-size: 16px;
-        }
-
-        .game-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 22px;
-        }
-
-        .library-game {
-            background: #17172b;
-            border: 1px solid #7540a8;
-            border-radius: 12px;
-            padding: 25px;
-            transition: 0.3s;
-        }
-
-        .library-game:hover {
-            transform: translateY(-7px);
-            box-shadow: 0 0 22px #8c35ff;
-        }
-
-        .game-icon {
-            font-size: 45px;
-            margin-bottom: 15px;
-        }
-
-        .library-game h2 {
-            color: #c78cff;
-            margin-bottom: 12px;
-            font-size: 21px;
-        }
-
-        .library-game p {
-            color: #ccc;
-            line-height: 1.6;
-        }
-
-        .category {
-            display: inline-block;
-            margin-top: 15px;
-            padding: 6px 12px;
-            background: #35204d;
-            color: #d9b5ff;
-            border-radius: 20px;
-            font-size: 12px;
-        }
-
-        .no-results {
-            display: none;
-            text-align: center;
-            color: #c78cff;
-            margin-top: 30px;
-        }
-    </style>
 </head>
-
 <body>
 
 <header>
-    <h2>👑 NEXUS GAMING</h2>
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="profile.html">Profile</a>
-        <a href="leaderboard.html">Leaderboard</a>
-        <a href="community.html">Community</a>
-    </nav>
+    <div class="container">
+        <h1 class="logo">NEXUS <span>GAMING</span></h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="games.html">Games</a>
+            <a href="profile.html">Profile</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="achievements.html">Achievements</a>
+            <a href="leaderboard.html">Leaderboard</a>
+            <a href="community.html">Community</a>
+            <a href="tournaments.html">Tournaments</a>
+            <a href="news.html">News</a>
+            <a href="support.html">Support</a>
+            <a href="contact.html">Contact</a>
+            <a href="settings.html">Settings</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+        </nav>
+    </div>
 </header>
 
-<main class="library">
+<main class="container">
+    <section class="page-heading">
+        <h2>EXPLORE THE <span>NEXUS</span></h2>
+        <p>Discover your next favourite game.</p>
+    </section>
 
-    <h1>🎮 GAME LIBRARY</h1>
+    <section class="game-library">
+        <input
+            type="search"
+            id="gameSearch"
+            placeholder="Search your favourite games..."
+            aria-label="Search games"
+        >
 
-    <p class="library-intro">
-        DISCOVER YOUR NEXT GAMING ADVENTURE
-    </p>
+        <div class="feature-grid" id="gameList">
 
-    <input
-        type="text"
-        id="gameSearch"
-        class="search-box"
-        placeholder="Search your favourite games..."
-        aria-label="Search games"
-    >
+            <div class="feature-card game">
+                <h3>⛏️ Minecraft</h3>
+                <p>Build, explore and survive.</p>
+                <span>Adventure / Sandbox</span>
+            </div>
 
-    <div class="game-grid" id="gameGrid">
+            <div class="feature-card game">
+                <h3>🚗 GTA V</h3>
+                <p>Explore an open-world city.</p>
+                <span>Action / Open World</span>
+            </div>
 
-        <article class="library-game">
-            <div class="game-icon">⛏️</div>
-            <h2>Minecraft</h2>
-            <p>Build, explore and survive in an endless block world.</p>
-            <span class="category">Sandbox</span>
-        </article>
+            <div class="feature-card game">
+                <h3>🎯 Valorant</h3>
+                <p>Test your skills in tactical combat.</p>
+                <span>FPS / Competitive</span>
+            </div>
 
-        <article class="library-game">
-            <div class="game-icon">🚗</div>
-            <h2>GTA V</h2>
-            <p>Explore a massive open world full of action.</p>
-            <span class="category">Open World</span>
-        </article>
+            <div class="feature-card game">
+                <h3>🏝️ Fortnite</h3>
+                <p>Battle, build and survive.</p>
+                <span>Battle Royale</span>
+            </div>
 
-        <article class="library-game">
-            <div class="game-icon">🎯</div>
-            <h2>Valorant</h2>
-            <p>Experience tactical competitive shooting.</p>
-            <span class="category">Competitive</span>
-        </article>
+            <div class="feature-card game">
+                <h3>⚔️ Elden Ring</h3>
+                <p>Explore a mysterious fantasy world.</p>
+                <span>Action RPG</span>
+            </div>
 
-        <article class="library-game">
-            <div class="game-icon">🏝️</div>
-            <h2>Fortnite</h2>
-            <p>Battle, build and survive with friends.</p>
-            <span class="category">Battle Royale</span>
-        </article>
+            <div class="feature-card game">
+                <h3>🏎️ Forza Horizon 5</h3>
+                <p>Experience exciting open-world racing.</p>
+                <span>Racing</span>
+            </div>
 
-        <article class="library-game">
-            <div class="game-icon">⚔️</div>
-            <h2>Elden Ring</h2>
-            <p>Explore a mysterious fantasy world.</p>
-            <span class="category">Adventure</span>
-        </article>
+            <div class="feature-card game">
+                <h3>💣 Counter-Strike 2</h3>
+                <p>Compete in tactical team matches.</p>
+                <span>FPS</span>
+            </div>
 
-        <article class="library-game">
-            <div class="game-icon">🏎️</div>
-            <h2>Forza Horizon 5</h2>
-            <p>Enjoy exciting open-world racing.</p>
-            <span class="category">Racing</span>
-        </article>
+            <div class="feature-card game">
+                <h3>🚀 No Man's Sky</h3>
+                <p>Discover planets across the universe.</p>
+                <span>Adventure / Exploration</span>
+            </div>
 
-        <article class="library-game">
-            <div class="game-icon">🔫</div>
-            <h2>Counter-Strike 2</h2>
-            <p>Compete in tactical multiplayer matches.</p>
-            <span class="category">Competitive</span>
-        </article>
+        </div>
 
-        <article class="library-game">
-            <div class="game-icon">🌌</div>
-            <h2>No Man's Sky</h2>
-            <p>Discover planets across a huge universe.</p>
-            <span class="category">Exploration</span>
-        </article>
-
-    </div>
-
-    <p class="no-results" id="noResults">
-        No games found. Try another search.
-    </p>
-
+        <p id="noResults" hidden>No games found. Try another search.</p>
+    </section>
 </main>
 
 <footer>
-    © 2026 NEXUS GAMING | LEGENDKING883
+    <div class="container">
+        <h2>NEXUS <span>GAMING</span></h2>
+        <p>PLAY. COMPETE. DOMINATE.</p>
+        <p>© <span id="year"></span> NEXUS GAMING. All rights reserved.</p>
+    </div>
 </footer>
 
+<script src="script.js"></script>
+
 <script>
-    const search = document.getElementById("gameSearch");
-    const cards = document.querySelectorAll(".library-game");
+    const searchBox = document.getElementById("gameSearch");
+    const games = document.querySelectorAll(".game");
     const noResults = document.getElementById("noResults");
 
-    search.addEventListener("input", function () {
-        const query = search.value.toLowerCase();
-        let visible = 0;
+    searchBox.addEventListener("input", function () {
+        const search = this.value.toLowerCase();
+        let visibleGames = 0;
 
-        cards.forEach(function (card) {
-            const match = card.textContent.toLowerCase().includes(query);
-            card.style.display = match ? "block" : "none";
+        games.forEach(function (game) {
+            const matches = game.textContent.toLowerCase().includes(search);
+            game.hidden = !matches;
 
-            if (match) visible++;
+            if (matches) visibleGames++;
         });
 
-        noResults.style.display = visible === 0 ? "block" : "none";
+        noResults.hidden = visibleGames !== 0;
     });
 </script>
 
