@@ -6,150 +6,104 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tournaments | NEXUS GAMING</title>
     <link rel="stylesheet" href="style.css">
-
-    <style>
-        .tournament-hero {
-            padding: 80px 20px;
-            text-align: center;
-            background: radial-gradient(circle, #35105e, #080812 75%);
-        }
-
-        .tournament-hero h1 {
-            font-size: clamp(35px, 6vw, 60px);
-            color: #c78cff;
-        }
-
-        .tournament-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 25px;
-        }
-
-        .tournament-card {
-            background: #17172b;
-            padding: 30px;
-            border: 1px solid #8c35ff;
-            border-radius: 14px;
-            transition: 0.3s;
-        }
-
-        .tournament-card:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 0 25px #8c35ff88;
-        }
-
-        .tournament-card h2 {
-            color: #c78cff;
-        }
-
-        .tournament-card p {
-            margin: 12px 0;
-        }
-
-        .prize {
-            color: #ffd700;
-            font-size: 25px;
-            font-weight: bold;
-        }
-
-        .status {
-            color: #aaffaa;
-            font-weight: bold;
-        }
-
-        .tournament-note {
-            color: #aaaaaa;
-            font-size: 13px;
-            margin-top: 20px;
-        }
-    </style>
 </head>
-
 <body>
 
 <header>
-    <h2>NEXUS GAMING</h2>
-
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="games.html">Games</a>
-        <a href="profile.html">Profile</a>
-        <a href="leaderboard.html">Leaderboard</a>
-        <a href="community.html">Community</a>
-        <a href="tournaments.html">Tournaments</a>
-    </nav>
+    <div class="container">
+        <h1 class="logo">NEXUS <span>GAMING</span></h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="games.html">Games</a>
+            <a href="profile.html">Profile</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="achievements.html">Achievements</a>
+            <a href="leaderboard.html">Leaderboard</a>
+            <a href="community.html">Community</a>
+            <a href="tournaments.html">Tournaments</a>
+            <a href="news.html">News</a>
+            <a href="support.html">Support</a>
+            <a href="contact.html">Contact</a>
+            <a href="settings.html">Settings</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+        </nav>
+    </div>
 </header>
 
-<section class="tournament-hero">
-    <h1>TOURNAMENT ARENA</h1>
-    <p>COMPETE. CONQUER. BECOME A LEGEND.</p>
-    <p>Welcome to the NEXUS Gaming Tournament Zone.</p>
-</section>
+<main class="container">
 
-<section>
-    <h2>UPCOMING TOURNAMENTS</h2>
+    <section class="page-heading">
+        <h2>NEXUS <span>TOURNAMENTS</span></h2>
+        <p>Enter the arena. Prove your skills. Claim glory.</p>
+    </section>
 
-    <div class="tournament-grid">
+    <section>
+        <h2 class="section-title">UPCOMING <span>COMPETITIONS</span></h2>
 
-        <div class="tournament-card">
-            <h2>MINECRAFT BATTLE</h2>
-            <p>Game: Minecraft</p>
-            <p>Mode: Survival Challenge</p>
-            <p class="prize">Prize: To be announced</p>
-            <p class="status">PLANNED</p>
-            <button class="btn" onclick="tournamentMessage()">Register Interest</button>
+        <div class="feature-grid">
+
+            <div class="feature-card">
+                <h2>⛏️</h2>
+                <h3>MINECRAFT BATTLE</h3>
+                <p>Game: Minecraft</p>
+                <p>Mode: Survival Challenge</p>
+                <p>Prize: To be announced</p>
+                <span>STATUS: PLANNED</span>
+                <br>
+                <button class="btn" onclick="nexusNotify('Minecraft tournament registration is coming soon!')">
+                    REGISTRATION COMING SOON
+                </button>
+            </div>
+
+            <div class="feature-card">
+                <h2>🎯</h2>
+                <h3>VALORANT CLASH</h3>
+                <p>Game: Valorant</p>
+                <p>Mode: Team Competition</p>
+                <p>Prize: To be announced</p>
+                <span>STATUS: PLANNED</span>
+                <br>
+                <button class="btn" onclick="nexusNotify('Valorant tournament registration is coming soon!')">
+                    REGISTRATION COMING SOON
+                </button>
+            </div>
+
+            <div class="feature-card">
+                <h2>🚗</h2>
+                <h3>GTA CHALLENGE</h3>
+                <p>Game: GTA V</p>
+                <p>Mode: Open World Challenge</p>
+                <p>Prize: To be announced</p>
+                <span>STATUS: PLANNED</span>
+                <br>
+                <button class="btn" onclick="nexusNotify('GTA tournament registration is coming soon!')">
+                    REGISTRATION COMING SOON
+                </button>
+            </div>
+
         </div>
+    </section>
 
-        <div class="tournament-card">
-            <h2>VALORANT CLASH</h2>
-            <p>Game: Valorant</p>
-            <p>Mode: Team Competition</p>
-            <p class="prize">Prize: To be announced</p>
-            <p class="status">PLANNED</p>
-            <button class="btn" onclick="tournamentMessage()">Register Interest</button>
+    <section class="player-section">
+        <div class="player-card">
+            <h2>READY FOR THE <span>CHALLENGE?</span></h2>
+            <p>Build your player profile before entering future competitions.</p>
+            <a href="profile.html" class="btn">VIEW PROFILE</a>
+            <a href="community.html" class="btn">COMMUNITY</a>
         </div>
+    </section>
 
-        <div class="tournament-card">
-            <h2>GTA CHALLENGE</h2>
-            <p>Game: GTA V</p>
-            <p>Mode: Custom Challenge</p>
-            <p class="prize">Prize: To be announced</p>
-            <p class="status">PLANNED</p>
-            <button class="btn" onclick="tournamentMessage()">Register Interest</button>
-        </div>
-
-    </div>
-
-    <p class="tournament-note">
-        These are proposed tournaments, not confirmed live events.
-        Registration is not currently connected to a server.
-    </p>
-</section>
-
-<section>
-    <h2>HOW TO PARTICIPATE</h2>
-    <p>1. Explore the tournament announcements.</p>
-    <p>2. Watch for official registration details.</p>
-    <p>3. Join the competition when registration opens.</p>
-    <p>4. Compete and aim for the top of the leaderboard!</p>
-</section>
+</main>
 
 <footer>
-    <p>© <span class="current-year">2026</span> NEXUS GAMING | LEGENDKING883</p>
-    <p>PLAY. COMPETE. DOMINATE.</p>
+    <div class="container">
+        <h2>NEXUS <span>GAMING</span></h2>
+        <p>PLAY. COMPETE. DOMINATE.</p>
+        <p>© <span id="year"></span> NEXUS GAMING. All rights reserved.</p>
+    </div>
 </footer>
 
 <script src="script.js"></script>
-
-<script>
-    function tournamentMessage() {
-        if (window.nexusNotify) {
-            window.nexusNotify("Tournament registration is coming soon!");
-        } else {
-            alert("Tournament registration is coming soon!");
-        }
-    }
-</script>
-
 </body>
 </html>
