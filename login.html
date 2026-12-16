@@ -6,110 +6,139 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login | NEXUS GAMING</title>
     <link rel="stylesheet" href="style.css">
-    <style>
-        .auth-container {
-            max-width: 430px;
-            margin: 65px auto;
-            padding: 35px;
-            background: #17172b;
-            border: 1px solid #8c35ff;
-            border-radius: 16px;
-            box-shadow: 0 0 30px #8c35ff55;
-        }
-
-        .auth-container h1 {
-            text-align: center;
-            color: #c78cff;
-            margin-bottom: 12px;
-        }
-
-        .auth-container p {
-            text-align: center;
-            margin-bottom: 25px;
-            color: #bbb;
-        }
-
-        .auth-container label {
-            display: block;
-            margin: 15px 0 8px;
-        }
-
-        .auth-container input {
-            width: 100%;
-            padding: 13px;
-            background: #080812;
-            border: 1px solid #7540a8;
-            border-radius: 6px;
-            color: white;
-            outline: none;
-        }
-
-        .auth-container input:focus {
-            border-color: #bd72ff;
-            box-shadow: 0 0 10px #8c35ff;
-        }
-
-        .auth-container button {
-            width: 100%;
-            margin-top: 25px;
-            padding: 14px;
-            background: #8c35ff;
-            color: white;
-            border: none;
-            border-radius: 6px;
-            cursor: pointer;
-            font-weight: bold;
-        }
-
-        .auth-container button:hover {
-            background: #b45cff;
-        }
-
-        .auth-links {
-            text-align: center;
-            margin-top: 22px;
-        }
-
-        .auth-links a {
-            color: #c78cff;
-        }
-    </style>
 </head>
 <body>
 
 <header>
-    <h2>👑 NEXUS GAMING</h2>
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="profile.html">Profile</a>
-    </nav>
+    <div class="container">
+        <h1 class="logo">NEXUS <span>GAMING</span></h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="games.html">Games</a>
+            <a href="profile.html">Profile</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="achievements.html">Achievements</a>
+            <a href="leaderboard.html">Leaderboard</a>
+            <a href="community.html">Community</a>
+            <a href="tournaments.html">Tournaments</a>
+            <a href="news.html">News</a>
+            <a href="support.html">Support</a>
+            <a href="contact.html">Contact</a>
+            <a href="settings.html">Settings</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+        </nav>
+    </div>
 </header>
 
-<main class="auth-container">
-    <h1>WELCOME BACK</h1>
-    <p>Enter the NEXUS gaming universe.</p>
+<main class="container">
 
-    <form id="loginForm">
-        <label for="username">Username</label>
-        <input id="username" type="text"
-               placeholder="Enter your username" required>
+    <section class="page-heading">
+        <h2>WELCOME <span>BACK</span></h2>
+        <p>Enter the NEXUS gaming universe.</p>
+    </section>
 
-        <label for="password">Password</label>
-        <input id="password" type="password"
-               placeholder="Enter your password" required>
+    <section class="player-section">
+        <div class="player-card">
 
-        <button type="submit">LOGIN</button>
-    </form>
+            <h2>👑 NEXUS <span>LOGIN</span></h2>
+            <p>Sign in to your player account.</p>
 
-    <div class="auth-links">
-        <p>New player? <a href="register.html">Create an account</a></p>
-        <a href="index.html">← Back to homepage</a>
-    </div>
+            <form id="loginForm">
+
+                <label for="username">Username or email</label>
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Enter username or email"
+                    autocomplete="username"
+                    required
+                    style="width:100%;padding:12px;margin:10px 0;"
+                >
+
+                <label for="password">Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter password"
+                    autocomplete="current-password"
+                    required
+                    style="width:100%;padding:12px;margin:10px 0;"
+                >
+
+                <label>
+                    <input type="checkbox" id="showPassword">
+                    Show password
+                </label>
+
+                <br><br>
+
+                <label>
+                    <input type="checkbox" id="rememberMe">
+                    Remember my username on this device
+                </label>
+
+                <br><br>
+
+                <button type="submit" class="btn">LOGIN</button>
+
+            </form>
+
+            <p id="loginStatus" aria-live="polite"></p>
+
+            <p>
+                Don't have an account?
+                <a href="register.html">Create one</a>
+            </p>
+
+            <p>
+                <a href="support.html">Forgot your password? Get support</a>
+            </p>
+
+        </div>
+    </section>
+
 </main>
 
 <footer>
-    © 2026 NEXUS GAMING | LEGENDKING883
+    <div class="container">
+        <h2>NEXUS <span>GAMING</span></h2>
+        <p>PLAY. COMPETE. DOMINATE.</p>
+        <p>© <span id="year"></span> NEXUS GAMING. All rights reserved.</p>
+    </div>
 </footer>
+
+<script src="script.js"></script>
+
+<script>
+    const passwordField = document.getElementById("password");
+    const showPassword = document.getElementById("showPassword");
+    const usernameField = document.getElementById("username");
+
+    showPassword.addEventListener("change", function() {
+        passwordField.type = this.checked ? "text" : "password";
+    });
+
+    const savedUsername = localStorage.getItem("nexus_saved_username");
+
+    if (savedUsername) {
+        usernameField.value = savedUsername;
+        document.getElementById("rememberMe").checked = true;
+    }
+
+    document.getElementById("loginForm").addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        if (document.getElementById("rememberMe").checked) {
+            localStorage.setItem("nexus_saved_username", usernameField.value.trim());
+        } else {
+            localStorage.removeItem("nexus_saved_username");
+        }
+
+        document.getElementById("loginStatus").textContent =
+            "This is a demonstration login page. Real account authentication is not connected yet.";
+    });
+</script>
 
 </body>
 </html>
