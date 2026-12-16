@@ -5,166 +5,124 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Games | NEXUS GAMING</title>
+
 <link rel="stylesheet" href="style.css">
 
 <style>
 .games-hero {
     text-align: center;
-    padding: 65px 20px;
-    background: radial-gradient(ellipse, #35145b, #090710 70%);
-    border-bottom: 1px solid #8239c9;
+    padding: 65px 20px 35px;
 }
 
-.games-hero h2 {
-    font-size: clamp(35px, 7vw, 65px);
-    color: white;
-    text-shadow: 0 0 25px #a855f7;
+.games-hero h1 {
+    font-size: clamp(35px, 6vw, 65px);
+    color: #b56cff;
+    text-shadow: 0 0 20px #8b32ff;
 }
 
 .games-hero p {
-    max-width: 600px;
-    margin: 15px auto;
+    color: #bbb;
+    margin-top: 12px;
 }
 
-.game-search {
-    display: block;
+.search-area {
     max-width: 550px;
-    margin: 30px auto 0;
-    padding: 16px;
-    border: 1px solid #a855f7;
-    border-radius: 10px;
-    background: #100d1c;
+    margin: 25px auto 45px;
+    padding: 0 15px;
+}
+
+#gameSearch {
+    width: 100%;
+    padding: 16px 20px;
+    border: 1px solid #9b4dff;
+    border-radius: 30px;
+    background: #151020;
     color: white;
     font-size: 16px;
-}
-
-.games-container {
-    max-width: 1250px;
-    width: 92%;
-    margin: 50px auto;
+    outline: none;
+    box-shadow: 0 0 15px #7828bd55;
 }
 
 .games-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
-    gap: 25px;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 28px;
+    max-width: 1250px;
+    margin: auto;
+    padding: 0 25px 70px;
 }
 
 .game-card {
+    position: relative;
+    height: 320px;
     overflow: hidden;
-    background: #111020;
-    border: 1px solid #43245f;
-    border-radius: 14px;
-    transition: 0.3s;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #251044, #090812);
+    border: 1px solid #843cff;
+    box-shadow: 0 0 15px #7626bd44;
+    transition: .35s;
 }
 
 .game-card:hover {
-    transform: translateY(-8px);
-    border-color: #bd75ff;
-    box-shadow: 0 0 25px #922cff55;
+    transform: translateY(-9px) scale(1.02);
+    box-shadow: 0 0 28px #a34dff99;
 }
 
-.game-art {
-    height: 190px;
-    position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    overflow: hidden;
-    background: linear-gradient(135deg, #35145b, #090912);
-}
-
-.game-art img {
-    position: absolute;
-    inset: 0;
+.game-card img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    border-radius: 0;
-    transition: transform 0.5s;
+    display: block;
+    transition: .5s;
 }
 
-.game-card:hover .game-art img {
-    transform: scale(1.08);
+.game-card:hover img {
+    transform: scale(1.09);
 }
 
-.game-art::after {
-    content: "";
+.game-overlay {
     position: absolute;
     inset: 0;
-    background: linear-gradient(
-        transparent 25%,
-        rgba(5, 5, 12, 0.85)
-    );
-    pointer-events: none;
+    background: linear-gradient(transparent 30%, rgba(5,3,12,.95));
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 22px;
 }
 
-.game-art span {
-    position: absolute;
-    z-index: 2;
-    bottom: 15px;
-    left: 12px;
-    right: 12px;
-    font-family: 'Orbitron', sans-serif;
-    font-size: 25px;
-    font-weight: 900;
+.game-overlay h2 {
     color: white;
-    text-align: center;
-    text-shadow: 0 0 15px #a855f7;
+    font-size: 25px;
+    margin-bottom: 8px;
 }
 
-.game-info {
-    padding: 20px;
-}
-
-.game-info h3 {
-    color: #d4a5ff;
-    font-size: 21px;
-}
-
-.game-info p {
-    min-height: 55px;
+.game-overlay p {
+    color: #ddd;
     font-size: 14px;
 }
 
 .game-tag {
     display: inline-block;
-    padding: 5px 10px;
-    margin-bottom: 12px;
-    border-radius: 5px;
-    background: #32194d;
-    color: #d9b6ff;
-    font-size: 11px;
-    font-weight: bold;
-}
-
-.game-info a {
-    display: inline-block;
-    margin-top: 10px;
-    padding: 10px 15px;
-    border-radius: 6px;
-    background: #922cff;
+    width: fit-content;
+    background: #873cff;
     color: white;
-    text-decoration: none;
-    font-weight: bold;
-    font-size: 13px;
-}
-
-.game-info a:hover {
-    background: #b66aff;
-    box-shadow: 0 0 15px #a855f7;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    margin-bottom: 10px;
 }
 
 .no-results {
     display: none;
     text-align: center;
-    padding: 35px;
-    color: #c084fc;
+    color: white;
+    padding: 30px;
 }
 
 @media(max-width:600px) {
     .games-grid {
         grid-template-columns: 1fr;
+        padding: 0 15px 50px;
     }
 }
 </style>
@@ -173,186 +131,135 @@
 <body>
 
 <header>
-    <h1>NEXUS GAMING</h1>
     <nav>
-        <a href="index.html">Home</a>
-        <a href="games.html">Games</a>
-        <a href="profile.html">Profile</a>
-        <a href="dashboard.html">Dashboard</a>
-        <a href="achievements.html">Achievements</a>
-        <a href="leaderboard.html">Leaderboard</a>
-        <a href="community.html">Community</a>
-        <a href="tournaments.html">Tournaments</a>
-        <a href="news.html">News</a>
-        <a href="support.html">Support</a>
-        <a href="contact.html">Contact</a>
-        <a href="settings.html">Settings</a>
-        <a href="login.html">Login</a>
-        <a href="register.html">Register</a>
+        <a href="index.html">HOME</a>
+        <a href="games.html">GAMES</a>
+        <a href="dashboard.html">DASHBOARD</a>
+        <a href="profile.html">PROFILE</a>
+        <a href="leaderboard.html">LEADERBOARD</a>
+        <a href="tournaments.html">TOURNAMENTS</a>
+        <a href="community.html">COMMUNITY</a>
+        <a href="about.html">ABOUT</a>
+        <a href="contact.html">CONTACT</a>
     </nav>
 </header>
 
 <section class="games-hero">
-    <h2>GAME LIBRARY</h2>
-    <p>Discover your next adventure. Explore, compete and dominate.</p>
+    <h1>EXPLORE GAMES</h1>
+    <p>Choose your battlefield. Find your game. Dominate.</p>
+</section>
 
+<div class="search-area">
     <input
         type="text"
         id="gameSearch"
-        class="game-search"
-        placeholder="Search games..."
-        aria-label="Search games"
+        placeholder="Search your favourite games..."
+        onkeyup="searchGames()"
     >
-</section>
-
-<main class="games-container">
-
-<div class="games-grid" id="gamesGrid">
-
-    <!-- MINECRAFT -->
-    <article class="game-card" data-name="minecraft">
-        <div class="game-art">
-            <img
-                src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1672970/header.jpg"
-                alt="Minecraft artwork"
-                onerror="this.style.display='none'"
-            >
-            <span>MINECRAFT</span>
-        </div>
-        <div class="game-info">
-            <span class="game-tag">SANDBOX / SURVIVAL</span>
-            <h3>Minecraft</h3>
-            <p>Build, explore, survive and create your own incredible world.</p>
-            <a href="https://www.minecraft.net/" target="_blank" rel="noopener">OFFICIAL WEBSITE ↗</a>
-        </div>
-    </article>
-
-    <!-- GTA V -->
-    <article class="game-card" data-name="gta v grand theft auto">
-        <div class="game-art">
-            <img
-                src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/header.jpg"
-                alt="Grand Theft Auto V artwork"
-                onerror="this.style.display='none'"
-            >
-            <span>GTA V</span>
-        </div>
-        <div class="game-info">
-            <span class="game-tag">ACTION / OPEN WORLD</span>
-            <h3>Grand Theft Auto V</h3>
-            <p>Explore Los Santos in an expansive open-world action adventure.</p>
-            <a href="https://www.rockstargames.com/gta-v" target="_blank" rel="noopener">OFFICIAL WEBSITE ↗</a>
-        </div>
-    </article>
-
-    <!-- VALORANT -->
-    <article class="game-card" data-name="valorant">
-        <div class="game-art">
-            <img
-                src="https://images.igdb.com/igdb/image/upload/t_cover_big/co2mvt.jpg"
-                alt="Valorant artwork"
-                onerror="this.style.display='none'"
-            >
-            <span>VALORANT</span>
-        </div>
-        <div class="game-info">
-            <span class="game-tag">TACTICAL SHOOTER</span>
-            <h3>Valorant</h3>
-            <p>Use strategy, precision and unique agent abilities to win.</p>
-            <a href="https://playvalorant.com/" target="_blank" rel="noopener">OFFICIAL WEBSITE ↗</a>
-        </div>
-    </article>
-
-    <!-- FORTNITE -->
-    <article class="game-card" data-name="fortnite">
-        <div class="game-art">
-            <img
-                src="https://cdn2.unrealengine.com/fortnite-og-social-1920x1080-1920x1080-5c2f6a4a9f7a.jpg"
-                alt="Fortnite artwork"
-                onerror="this.style.display='none'"
-            >
-            <span>FORTNITE</span>
-        </div>
-        <div class="game-info">
-            <span class="game-tag">BATTLE ROYALE</span>
-            <h3>Fortnite</h3>
-            <p>Battle, build and experience a constantly changing game world.</p>
-            <a href="https://www.fortnite.com/" target="_blank" rel="noopener">OFFICIAL WEBSITE ↗</a>
-        </div>
-    </article>
-
-    <!-- FORZA HORIZON 5 -->
-    <article class="game-card" data-name="forza horizon 5 forza">
-        <div class="game-art">
-            <img
-                src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/header.jpg"
-                alt="Forza Horizon 5 artwork"
-                onerror="this.style.display='none'"
-            >
-            <span>FORZA HORIZON 5</span>
-        </div>
-        <div class="game-info">
-            <span class="game-tag">RACING</span>
-            <h3>Forza Horizon 5</h3>
-            <p>Race through a beautiful open-world recreation of Mexico.</p>
-            <a href="https://forza.net/" target="_blank" rel="noopener">OFFICIAL WEBSITE ↗</a>
-        </div>
-    </article>
-
-    <!-- COUNTER-STRIKE 2 -->
-    <article class="game-card" data-name="counter strike 2 cs2">
-        <div class="game-art">
-            <img
-                src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/header.jpg"
-                alt="Counter-Strike 2 artwork"
-                onerror="this.style.display='none'"
-            >
-            <span>COUNTER-STRIKE 2</span>
-        </div>
-        <div class="game-info">
-            <span class="game-tag">COMPETITIVE FPS</span>
-            <h3>Counter-Strike 2</h3>
-            <p>Compete in tactical team-based matches that test your skills.</p>
-            <a href="https://www.counter-strike.net/cs2" target="_blank" rel="noopener">OFFICIAL WEBSITE ↗</a>
-        </div>
-    </article>
-
 </div>
 
+<section class="games-grid" id="gamesGrid">
+
+    <div class="game-card" data-name="minecraft">
+        <img src="images/minecraft.jpg"
+             alt="Minecraft"
+             onerror="this.style.display='none'">
+        <div class="game-overlay">
+            <span class="game-tag">SANDBOX</span>
+            <h2>MINECRAFT</h2>
+            <p>Build, explore and survive your own world.</p>
+        </div>
+    </div>
+
+    <div class="game-card" data-name="gta grand theft auto">
+        <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/header.jpg"
+             alt="GTA V"
+             onerror="this.style.display='none'">
+        <div class="game-overlay">
+            <span class="game-tag">ACTION</span>
+            <h2>GTA V</h2>
+            <p>Explore Los Santos and create your own story.</p>
+        </div>
+    </div>
+
+    <div class="game-card" data-name="valorant">
+        <img src="images/valorant.jpg"
+             alt="Valorant"
+             onerror="this.style.display='none'">
+        <div class="game-overlay">
+            <span class="game-tag">TACTICAL FPS</span>
+            <h2>VALORANT</h2>
+            <p>Master your agents and win every round.</p>
+        </div>
+    </div>
+
+    <div class="game-card" data-name="fortnite">
+        <img src="images/fortnite.jpg"
+             alt="Fortnite"
+             onerror="this.style.display='none'">
+        <div class="game-overlay">
+            <span class="game-tag">BATTLE ROYALE</span>
+            <h2>FORTNITE</h2>
+            <p>Drop in, build, battle and claim victory.</p>
+        </div>
+    </div>
+
+    <div class="game-card" data-name="forza horizon 5 forza">
+        <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/header.jpg"
+             alt="Forza Horizon 5"
+             onerror="this.style.display='none'">
+        <div class="game-overlay">
+            <span class="game-tag">RACING</span>
+            <h2>FORZA HORIZON 5</h2>
+            <p>Race through beautiful landscapes.</p>
+        </div>
+    </div>
+
+    <div class="game-card" data-name="counter strike cs2 counter strike 2">
+        <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/header.jpg"
+             alt="Counter-Strike 2"
+             onerror="this.style.display='none'">
+        <div class="game-overlay">
+            <span class="game-tag">COMPETITIVE FPS</span>
+            <h2>COUNTER-STRIKE 2</h2>
+            <p>Teamwork, precision and tactical combat.</p>
+        </div>
+    </div>
+
+</section>
+
 <div class="no-results" id="noResults">
-    <h3>No games found!</h3>
+    <h2>No games found!</h2>
     <p>Try searching for another game.</p>
 </div>
 
-</main>
-
 <footer>
-    <h2>NEXUS GAMING</h2>
-    <p>PLAY. COMPETE. DOMINATE.</p>
-    <p>© <span class="current-year">2026</span> NEXUS GAMING. All rights reserved.</p>
+    <p>© 2026 NEXUS GAMING | PLAY. COMPETE. DOMINATE.</p>
 </footer>
 
-<script src="script.js"></script>
-
 <script>
-const searchBox = document.getElementById("gameSearch");
-const gameCards = document.querySelectorAll(".game-card");
-const noResults = document.getElementById("noResults");
+function searchGames() {
+    const search = document.getElementById("gameSearch")
+        .value.toLowerCase().trim();
 
-searchBox.addEventListener("input", function() {
-    const search = this.value.toLowerCase().trim();
+    const cards = document.querySelectorAll(".game-card");
     let visibleCount = 0;
 
-    gameCards.forEach(function(card) {
-        const visible = card.dataset.name.includes(search);
-        card.style.display = visible ? "" : "none";
+    cards.forEach(card => {
+        const name = card.dataset.name.toLowerCase();
+        const title = card.innerText.toLowerCase();
 
-        if (visible) visibleCount++;
+        if (name.includes(search) || title.includes(search)) {
+            card.style.display = "block";
+            visibleCount++;
+        } else {
+            card.style.display = "none";
+        }
     });
 
-    noResults.style.display =
+    document.getElementById("noResults").style.display =
         visibleCount === 0 ? "block" : "none";
-});
+}
 </script>
 
 </body>
